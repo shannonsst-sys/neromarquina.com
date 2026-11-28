@@ -1,0 +1,22 @@
+---
+import { productPath, type Product } from "../data/products";
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+---
+
+<article class="product-card">
+  <a href={productPath(product.slug)} aria-label={`View ${product.name}`}>
+    <div class="product-media">
+      <img src={product.image} alt={product.imageAlt} loading="lazy" width="800" height="600" />
+      <span>{product.audience}</span>
+    </div>
+    <div class="product-body">
+      <p class="eyebrow">{product.eyebrow}</p>
+      <h3>{product.name}</h3>
+      <p>{product.summary}</p>
+    </div>
+  </a>
+</article>

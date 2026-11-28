@@ -1,0 +1,62 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { breadcrumbSchema } from "../data/schema";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "About" },
+];
+const title = "About Nero Marquina Stone Factory | Shuitou, Fujian";
+const description =
+  "Stone supply, custom fabrication and export communication from Shuitou, Nan'an, Fujian. Slabs, tiles, blocks and finished stonework.";
+---
+
+<Base title={title} description={description} page="about" jsonLd={[breadcrumbSchema(crumbs.map((item) => ({ name: item.name, href: item.href ?? "/about/" })))]}>
+  <Breadcrumb items={crumbs} />
+  <section class="section compact">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">About the factory</p>
+        <h1 class="about-title">Stone supply, custom fabrication and export communication from Shuitou.</h1>
+        <p class="measure">
+          Nero Marquina is built as a focused stone brand for black marble buyers, interior designers and project owners. The factory can support slabs, blocks, cut-to-size tiles, countertops, basins and other finished stonework.
+        </p>
+        <ul class="meta-list">
+          <li>Located in Fujian, China</li>
+          <li>B2B and B2C inquiries</li>
+          <li>Custom fabrication</li>
+        </ul>
+      </div>
+      <div class="media-frame">
+        <img
+          src="/assets/images/optimized/gallery/nero-marquina-interior-05.webp"
+          alt="Nero Marquina marble floor and wall in an interior hallway"
+          width="960"
+          height="1200"
+        />
+      </div>
+    </div>
+  </section>
+  <section class="section band-ivory">
+    <div class="container grid three">
+      <article>
+        <p class="eyebrow">01</p>
+        <h2>Material</h2>
+        <p>Focused stone selection for Nero Marquina and companion dramatic stones, with photos and details for buyer review.</p>
+      </article>
+      <article>
+        <p class="eyebrow">02</p>
+        <h2>Fabrication</h2>
+        <p>Cut-to-size processing, edge profiles, sink openings, dry layout and custom dimensions based on drawings.</p>
+      </article>
+      <article>
+        <p class="eyebrow">03</p>
+        <h2>Export</h2>
+        <p>Factory communication, packing details and order coordination for international stone buyers.</p>
+      </article>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

@@ -1,0 +1,93 @@
+---
+import "../styles/global.css";
+import Seo from "../components/Seo.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import FloatingActions from "../components/FloatingActions.astro";
+import { organizationSchema } from "../data/schema";
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+  type?: "website" | "article";
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown>[];
+  page?: string;
+}
+
+const { title, description, image, imageAlt, type, noindex, jsonLd = [], page = "" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Seo
+      title={title}
+      description={description}
+      image={image}
+      imageAlt={imageAlt}
+      type={type}
+      noindex={noindex}
+      jsonLd={[organizationSchema(), ...jsonLd]}
+    />
+  </head>
+  <body>
+    <div class="site-shell" data-page={page}>
+      <a class="skip-link" href="#main">Skip to content</a>
+      <Header />
+      <main id="main" class="site-main">
+        <slot />
+      </main>
+      <Footer />
+      <FloatingActions />
+    </div>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>("[data-nav-toggle]");
+      const nav = document.querySelector<HTMLElement>("[data-nav]");
+      const closeNav = () => {
+        toggle?.setAttribute("aria-expanded", "false");
+        toggle?.setAttribute("aria-label", "Open navigation");
+        nav?.classList.remove("open");
+      };
+      toggle?.addEventListener("click", () => {
+        const open = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!open));
+        toggle.setAttribute("aria-label", open ? "Open navigation" : "Close navigation");
+        nav?.classList.toggle("open", !open);
+      });
+      nav?.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", closeNav);
+      });
+      let lastY = window.scrollY;
+      const topButton = document.querySelector<HTMLButtonElement>("[data-back-to-top]");
+      const syncTop = () => topButton?.classList.toggle("visible", window.scrollY > 520);
+      window.addEventListener(
+        "scroll",
+        () => {
+          const y = window.scrollY;
+          if (nav?.classList.contains("open") && Math.abs(y - lastY) > 12) closeNav();
+          lastY = y;
+          syncTop();
+        },
+        { passive: true },
+      );
+      window.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeNav();
+      });
+      topButton?.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      syncTop();
+
+      const status = document.querySelector<HTMLElement>("[data-form-status]");
+      if (status && new URLSearchParams(window.location.search).get("sent") === "1") {
+        status.hidden = false;
+        status.focus();
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+---
+import { footerCompany, footerProducts, mailto, site } from "../data/site";
+---
+
+<footer class="site-footer band-dark dark">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">NM</span>
+      <h2>Nero Marquina</h2>
+      <p>Premium black marble slabs, tiles, blocks and finished stonework from Fujian, China.</p>
+    </div>
+    <div class="footer-columns">
+      <div>
+        <h3>Products</h3>
+        <ul>
+          {footerProducts.map((item) => (
+            <li><a href={item.href}>{item.label}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          {footerCompany.map((item) => (
+            <li><a href={item.href}>{item.label}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href={site.whatsapp}>{site.phoneDisplay}</a></li>
+          <li><a href={mailto()}>{site.email}</a></li>
+          <li><a href="/contact/">{site.addressLine}</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Nero Marquina Stone Factory. All rights reserved.</span>
+    <span>Shuitou, Nan'an, Fujian</span>
+  </div>
+</footer>

@@ -1,0 +1,74 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import BlogCard from "../../components/BlogCard.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { getPost, otherPosts, postPath, posts } from "../../data/posts";
+import { absolute, breadcrumbSchema } from "../../data/schema";
+import { site } from "../../data/site";
+
+export function getStaticPaths() {
+  return posts.map((post) => ({ params: { slug: post.slug } }));
+}
+
+const { slug } = Astro.params;
+const post = getPost(slug ?? "");
+if (!post) throw new Error(`Unknown post ${slug}`);
+const path = postPath(post.slug);
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Journal", href: "/blog/" },
+  { name: post.title, href: path },
+];
+---
+
+<Base
+  title={post.seoTitle}
+  description={post.seoDescription}
+  type="article"
+  page="article"
+  jsonLd={[
+    breadcrumbSchema(crumbs),
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: post.title,
+      description: post.seoDescription,
+      datePublished: post.date,
+      dateModified: site.contentUpdated,
+      image: absolute(post.image),
+      author: { "@type": "Organization", name: site.name },
+      publisher: {
+        "@type": "Organization",
+        name: site.name,
+        logo: { "@type": "ImageObject", url: absolute("/favicon.svg") },
+      },
+      mainEntityOfPage: absolute(path),
+    },
+  ]}
+>
+  <Breadcrumb items={crumbs} />
+  <article>
+    <header class="article-hero dark">
+      <img src={post.image} alt={post.imageAlt} width="1600" height="1000" />
+      <div class="container">
+        <p class="eyebrow">{post.category}</p>
+        <h1>{post.title}</h1>
+        <time datetime={post.date}>{post.date}</time>
+      </div>
+    </header>
+    <div class="container article-body">
+      {post.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </article>
+  <section class="section band-ivory">
+    <div class="container">
+      <p class="eyebrow">Stone journal</p>
+      <h2>More buying notes</h2>
+      <div class="blog-list">
+        {otherPosts(post.slug).map((item) => <BlogCard post={item} />)}
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neromarquina.com/sitemap.xml
