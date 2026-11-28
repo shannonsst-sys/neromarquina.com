@@ -1,0 +1,39 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import ProductCard from "../../components/ProductCard.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { categories, categoryPath } from "../../data/categories";
+import { products } from "../../data/products";
+import { breadcrumbSchema } from "../../data/schema";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Products", href: "/products/" },
+];
+const title = "Nero Marquina Products | Slabs, Tiles and Stonework";
+const description =
+  "Browse Nero Marquina marble, slabs, tiles, blocks, countertops, basins and exotic stones for B2B supply and luxury interiors.";
+---
+
+<Base title={title} description={description} page="products" jsonLd={[breadcrumbSchema(crumbs)]}>
+  <Breadcrumb items={crumbs} />
+  <section class="section compact">
+    <div class="container">
+      <p class="eyebrow">Product catalog</p>
+      <h1 class="catalog-title">Premium black marble and fabricated stonework.</h1>
+      <p class="measure">Browse products for B2B import, wholesale distribution, project fabrication and private luxury interiors.</p>
+      <div class="category-links">
+        {categories.map((category) => <a href={categoryPath(category.slug)}>{category.name}</a>)}
+      </div>
+    </div>
+  </section>
+  <section class="section band-ivory">
+    <div class="container">
+      <div class="product-grid">
+        {products.map((product) => <ProductCard product={product} />)}
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

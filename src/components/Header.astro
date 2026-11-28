@@ -1,0 +1,32 @@
+---
+import { isCurrent, nav, site } from "../data/site";
+
+const path = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Nero Marquina home">
+      <span class="brand-mark" aria-hidden="true">NM</span>
+      <span>
+        <strong>Nero Marquina</strong>
+        <small>Stone Factory</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav" data-nav aria-label="Primary">
+      {
+        nav.map((item) => (
+          <a href={item.href} aria-current={isCurrent(item.href, path) ? "page" : undefined}>
+            {item.label}
+          </a>
+        ))
+      }
+      <a class="nav-cta" href={site.whatsapp}>Inquiry</a>
+    </nav>
+  </div>
+</header>

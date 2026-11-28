@@ -1,0 +1,172 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumb from "../components/Breadcrumb.astro";
+import { breadcrumbSchema } from "../data/schema";
+import { mailto, site } from "../data/site";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Contact" },
+];
+const title = "Contact Nero Marquina Factory | Slabs and Custom Stone";
+const description =
+  "Contact the Shuitou factory for Nero Marquina slabs, blocks, tiles and custom fabrication. WhatsApp +86 187 0262 0038 or email info@neromarquina.com.";
+
+const interests = [
+  "Nero Marquina Slabs",
+  "Nero Marquina Tiles",
+  "Nero Marquina Blocks",
+  "Countertops / Islands",
+  "Basins / Vanity Tops",
+  "Other Stone / Custom Project",
+];
+---
+
+<Base
+  title={title}
+  description={description}
+  page="contact"
+  jsonLd={[
+    breadcrumbSchema([
+      { name: "Home", href: "/" },
+      { name: "Contact", href: "/contact/" },
+    ]),
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      name: title,
+      url: `${site.url}/contact/`,
+      about: { "@type": "Organization", name: site.name },
+    },
+  ]}
+>
+  <Breadcrumb items={crumbs} />
+  <section class="section compact">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1 class="contact-title">Talk to the factory about slabs, blocks or finished stonework.</h1>
+        <p>
+          Send product name, quantity, destination, drawings or reference photos. We will review material selection and fabrication details before quoting.
+        </p>
+        <div class="inline-actions">
+          <a class="button primary" href={site.whatsapp}>WhatsApp {site.phoneDisplay}</a>
+          <a class="button secondary" href={mailto("Nero Marquina factory inquiry")}>Email {site.email}</a>
+        </div>
+      </div>
+      <div class="contact-panel">
+        <h2>Factory details</h2>
+        <dl>
+          <div>
+            <dt>Phone / WhatsApp</dt>
+            <dd><a href={site.whatsapp}>{site.phoneDisplay}</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href={mailto()}>{site.email}</a></dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd>{site.addressLine}</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container inquiry-layout">
+      <div>
+        <p class="eyebrow">Inquiry form</p>
+        <h2>Send product details for a fast factory quotation.</h2>
+        <p>
+          Use the form for slab bundles, blocks, cut-to-size tiles, countertops, basins or custom stonework. The more details you send, the faster we can confirm material and processing options.
+        </p>
+        <ul class="meta-list">
+          <li>Product name</li>
+          <li>Quantity or size</li>
+          <li>Finish and thickness</li>
+          <li>Destination country</li>
+        </ul>
+      </div>
+      <form class="inquiry-form" action={site.formAction} method="POST">
+        <p class="form-status" data-form-status hidden tabindex="-1" role="status">
+          Your inquiry has been sent to the Nero Marquina factory. We will review the details you sent.
+        </p>
+        <div class="honeypot" aria-hidden="true">
+          <label>
+            Leave this field empty
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+          </label>
+        </div>
+        <input type="hidden" name="_subject" value="New Nero Marquina website inquiry" />
+        <input type="hidden" name="_next" value={`${site.url}/contact/?sent=1`} />
+        <input type="hidden" name="source" value="neromarquina.com contact page" />
+        <div class="form-grid">
+          <label for="inquiry-name">
+            <span class="label-text">Name <span class="req">(required)</span></span>
+            <input id="inquiry-name" name="name" type="text" autocomplete="name" required />
+          </label>
+          <label for="inquiry-email">
+            <span class="label-text">Email <span class="req">(required)</span></span>
+            <input id="inquiry-email" name="email" type="email" autocomplete="email" required />
+          </label>
+          <label for="inquiry-phone">
+            <span class="label-text">WhatsApp / Phone</span>
+            <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" />
+          </label>
+          <label for="inquiry-company">
+            <span class="label-text">Company</span>
+            <input id="inquiry-company" name="company" type="text" autocomplete="organization" />
+          </label>
+          <label for="inquiry-product">
+            <span class="label-text">Product interest <span class="req">(required)</span></span>
+            <select id="inquiry-product" name="product_interest" required>
+              <option value="">Select a product</option>
+              {interests.map((interest) => <option value={interest}>{interest}</option>)}
+            </select>
+          </label>
+          <label for="inquiry-quantity">
+            <span class="label-text">Quantity / Size</span>
+            <input id="inquiry-quantity" name="quantity_or_size" type="text" placeholder="e.g. 1 container, 300 m2, custom sizes" />
+          </label>
+          <label class="full" for="inquiry-destination">
+            <span class="label-text">Destination</span>
+            <input id="inquiry-destination" name="destination" type="text" placeholder="Country, city or destination port" />
+          </label>
+          <label class="full" for="inquiry-message">
+            <span class="label-text">Project details <span class="req">(required)</span></span>
+            <textarea id="inquiry-message" name="message" rows="6" required placeholder="Tell us the material, finish, thickness, drawings, timeline or reference photos."></textarea>
+          </label>
+        </div>
+        <button type="submit">Send Inquiry</button>
+        <p class="form-note">Your message is sent securely to the Nero Marquina factory inbox.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section band-ivory faq-section">
+    <div class="container">
+      <p class="eyebrow">FAQ</p>
+      <h2>Before you inquire</h2>
+      <div class="faq-grid">
+        <article>
+          <h3>Can you supply both slabs and finished products?</h3>
+          <p>Yes. We can supply slabs, tiles, blocks and fabricated pieces such as countertops, islands, vanity tops, basins and wall panels.</p>
+        </article>
+        <article>
+          <h3>Do you work with B2B buyers and private projects?</h3>
+          <p>Yes. Importers, wholesalers, fabricators, contractors, designers and private owners can contact us for different order types.</p>
+        </article>
+        <article>
+          <h3>Can I request custom sizes?</h3>
+          <p>Yes. Send drawings, sizes, thickness, finish and edge details by WhatsApp or email. We will review the fabrication requirements before quoting.</p>
+        </article>
+        <article>
+          <h3>Where is the factory?</h3>
+          <p>{site.addressLine}.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</Base>

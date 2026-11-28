@@ -1,0 +1,43 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
+import ProductCard from "../../../components/ProductCard.astro";
+import CtaBand from "../../../components/CtaBand.astro";
+import { categories, categoryPath, productsInCategory } from "../../../data/categories";
+import { breadcrumbSchema } from "../../../data/schema";
+
+export function getStaticPaths() {
+  return categories.map((category) => ({ params: { slug: category.slug } }));
+}
+
+const { slug } = Astro.params;
+const category = categories.find((item) => item.slug === slug);
+if (!category) throw new Error(`Unknown category ${slug}`);
+const items = productsInCategory(category.slug);
+const path = categoryPath(category.slug);
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Products", href: "/products/" },
+  { name: category.name, href: path },
+];
+---
+
+<Base title={category.seoTitle} description={category.seoDescription} page="category" jsonLd={[breadcrumbSchema(crumbs)]}>
+  <section class="category-hero dark">
+    <img src={category.image} alt={category.imageAlt} width="1600" height="1000" />
+    <div class="container">
+      <p class="eyebrow">Category</p>
+      <h1>{category.name}</h1>
+      <p>{category.description}</p>
+    </div>
+  </section>
+  <Breadcrumb items={crumbs} />
+  <section class="section">
+    <div class="container">
+      <div class="product-grid">
+        {items.map((product) => <ProductCard product={product} />)}
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

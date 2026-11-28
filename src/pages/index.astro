@@ -1,0 +1,155 @@
+---
+import Base from "../layouts/Base.astro";
+import ProductCard from "../components/ProductCard.astro";
+import BlogCard from "../components/BlogCard.astro";
+import { categories, categoryPath } from "../data/categories";
+import { homepageProductSlugs, productsBySlugs } from "../data/products";
+import { homepagePostSlugs, posts } from "../data/posts";
+import { mailto, site } from "../data/site";
+
+const featured = productsBySlugs(homepageProductSlugs);
+const notes = posts.filter((post) => homepagePostSlugs.includes(post.slug as (typeof homepagePostSlugs)[number]));
+const title = "Nero Marquina Marble Slabs and Custom Fabrication | Shuitou Factory";
+const description =
+  "Premium Nero Marquina black marble slabs, tiles and custom stonework from Shuitou, Fujian. Factory supply for B2B buyers, designers and luxury projects.";
+---
+
+<Base title={title} description={description} page="home">
+  <section class="home-hero dark">
+    <div class="hero-bg">
+      <img
+        src="/assets/images/optimized/hero/nero-marquina-hero.webp"
+        alt="Nero Marquina black marble slabs standing in the factory warehouse"
+        width="1200"
+        height="1600"
+      />
+    </div>
+    <div class="container hero-content">
+      <div>
+        <p class="eyebrow">Nero Marquina stone factory</p>
+        <h1>Nero Marquina</h1>
+        <p class="lead">
+          Premium black marble slabs, tiles, blocks and finished stonework for global B2B buyers, designers and private luxury projects.
+        </p>
+        <div class="inline-actions">
+          <a class="button primary" href="/products/">Explore Products</a>
+          <a class="button ghost" href={site.whatsapp}>WhatsApp Factory</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div>
+          <strong>Factory</strong>
+          <span>Cut-to-size fabrication</span>
+        </div>
+        <div>
+          <strong>Global</strong>
+          <span>Export-ready supply</span>
+        </div>
+        <div>
+          <strong>B2B+B2C</strong>
+          <span>Projects, dealers, designers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <img src="/assets/images/optimized/hero/grand-antique-marble.webp" alt="Grand Antique marble slab with graphic black and white veins" width="640" height="256" />
+      <img src="/assets/images/optimized/hero/nero-marquina-basin.webp" alt="Nero Marquina marble basin in a dark interior" width="640" height="256" />
+      <img src="/assets/images/optimized/hero/st-laurent-marble.webp" alt="St. Laurent marble slab with warm gold and white veining" width="640" height="256" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title left">
+        <p class="eyebrow">Product catalog</p>
+        <h2>Selected stones for trade buyers and luxury projects.</h2>
+        <p>From export slabs and blocks to finished countertops, basins and cut-to-size tiles, every product page is built for fast inquiry.</p>
+      </div>
+      <div class="product-grid">
+        {featured.map((product) => <ProductCard product={product} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-ivory">
+    <div class="container">
+      <div class="section-title left">
+        <p class="eyebrow">Buy by requirement</p>
+        <h2>A clear route for B2B sourcing and B2C custom work.</h2>
+        <p>Choose slab supply, blocks, cut-to-size tiles or finished fabrication according to your project stage.</p>
+      </div>
+      <div class="category-grid">
+        {
+          categories.map((category) => (
+            <a class="category-tile" href={categoryPath(category.slug)}>
+              <img src={category.image} alt={category.imageAlt} loading="lazy" width="800" height="1000" />
+              <div>
+                <h3>{category.name}</h3>
+                <p>{category.description}</p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-dark dark">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Why choose us</p>
+        <h2>Material selection and fabrication in one disciplined workflow.</h2>
+        <p>
+          Located in Shuitou, Fujian, the factory is positioned for stone sourcing, processing and export coordination. The site is designed to convert both professional buyers and design-led private inquiries.
+        </p>
+      </div>
+      <div class="why-grid">
+        <article>
+          <span>01</span>
+          <h3>Factory fabrication</h3>
+          <p>Cutting, edge work, drilling, dry layout and custom dimensions for finished stone products.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Export-ready workflow</h3>
+          <p>Selection photos, packing confirmation and direct communication before container loading.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Luxury visual focus</h3>
+          <p>Nero Marquina and companion statement stones selected for premium interiors and sales presentations.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>B2B and B2C fit</h3>
+          <p>Support for importers, wholesalers, contractors, designers and private custom projects.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title left">
+        <p class="eyebrow">Stone journal</p>
+        <h2>Buying notes for black marble projects.</h2>
+      </div>
+      <div class="blog-list">
+        {notes.map((post) => <BlogCard post={post} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta band-dark dark">
+    <div class="container cta-inner">
+      <div>
+        <p class="eyebrow">Start a stone inquiry</p>
+        <h2>Send drawings, slab targets or project photos. We will review the best route from material to finished stone.</h2>
+      </div>
+      <div class="cta-actions">
+        <a class="button primary" href={site.whatsapp}>WhatsApp Inquiry</a>
+        <a class="button ghost" href={mailto("Nero Marquina factory inquiry")}>Email the Factory</a>
+      </div>
+    </div>
+  </section>
+</Base>

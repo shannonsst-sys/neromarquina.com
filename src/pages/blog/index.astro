@@ -1,0 +1,47 @@
+---
+import Base from "../../layouts/Base.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import BlogCard from "../../components/BlogCard.astro";
+import { posts } from "../../data/posts";
+import { breadcrumbSchema } from "../../data/schema";
+import { site } from "../../data/site";
+
+const crumbs = [
+  { name: "Home", href: "/" },
+  { name: "Journal", href: "/blog/" },
+];
+const title = "Stone Journal | Nero Marquina Buying Guides";
+const description = "Buying guides and design notes for Nero Marquina marble, black stone countertops and custom factory fabrication.";
+---
+
+<Base
+  title={title}
+  description={description}
+  page="blog"
+  jsonLd={[
+    breadcrumbSchema(crumbs),
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      name: "Stone Journal",
+      description,
+      url: `${site.url}/blog/`,
+      publisher: { "@type": "Organization", name: site.name },
+    },
+  ]}
+>
+  <Breadcrumb items={crumbs} />
+  <section class="section compact page-hero">
+    <div class="container">
+      <p class="eyebrow">Stone journal</p>
+      <h1>Buying guides and design notes for black stone projects.</h1>
+    </div>
+  </section>
+  <section class="section band-ivory">
+    <div class="container">
+      <div class="blog-list">
+        {posts.map((post) => <BlogCard post={post} />)}
+      </div>
+    </div>
+  </section>
+</Base>
