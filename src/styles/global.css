@@ -460,6 +460,25 @@ p { color: #111111b8; }
 .article-hero time { color: #f7f1e6b8; }
 .article-body { max-width: 800px; padding: clamp(58px, 8vw, 96px) 0; }
 .article-body p { font-size: 1.14rem; }
+.article-body h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  line-height: 1.25;
+  margin: 2.15em 0 0.7em;
+}
+.article-body a {
+  color: var(--color-olive);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+.article-body a:hover { color: var(--color-brass); }
+.article-body figure { margin: 2.1em 0; }
+.article-body figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+
 
 .product-intro {
   display: grid;

@@ -1,3 +1,21 @@
+export interface PostBlockParagraph {
+  type: "p";
+  html: string;
+}
+
+export interface PostBlockHeading {
+  type: "h2";
+  text: string;
+}
+
+export interface PostBlockImage {
+  type: "image";
+  src: string;
+  alt: string;
+}
+
+export type PostBlock = PostBlockParagraph | PostBlockHeading | PostBlockImage;
+
 export interface Post {
   slug: string;
   title: string;
@@ -6,7 +24,9 @@ export interface Post {
   date: string;
   image: string;
   imageAlt: string;
+  ogImage?: string;
   paragraphs: string[];
+  body?: PostBlock[];
   seoTitle: string;
   seoDescription: string;
 }
@@ -14,6 +34,67 @@ export interface Post {
 const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
+  {
+    slug: "what-is-nero-marquina-marble",
+    title: "What Is Nero Marquina Marble?",
+    excerpt:
+      "A clear introduction to Nero Marquina marble: color, veining, supply formats, finishes and how project buyers typically source it.",
+    category: "Buying Guide",
+    date: "2026-11-29",
+    image: img("blog/what-is-nero-marquina-marble-hero.webp"),
+    imageAlt:
+      "Nero Marquina marble slabs with deep black surfaces and vivid white veining in a stone factory warehouse",
+    ogImage: img("blog/what-is-nero-marquina-marble-og.jpg"),
+    paragraphs: [
+      "Nero Marquina marble is a deep black natural marble with vivid white veining, supplied as slabs, tiles, blocks and finished stonework for luxury interiors.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble is a deep black natural marble with vivid white veining. On this site it is the signature stone of the collection, specified for luxury interiors and architectural details, and supplied as slabs, tiles, blocks and fabricated pieces from the factory in Shuitou, Nan'an, Fujian.",
+      },
+      { type: "h2", text: "Color, veining and finish" },
+      {
+        type: "p",
+        html: "The visual character of Nero Marquina marble comes from contrast: a dark field crossed by white veins that can be fine and quiet or bold and graphic. Some projects need a calmer surface for large floors or wall planes, while a feature wall, fireplace or island may call for stronger movement.",
+      },
+      {
+        type: "p",
+        html: "Finish changes how that contrast reads. A polished surface deepens the black and sharpens the veining, which is why polished material is common in luxury interiors. Honed, leathered or brushed finishes soften the reflection and can feel more at ease in bathrooms and residential floors. Bookmatched layouts can be prepared on request when a project needs a mirrored vein pattern.",
+      },
+      { type: "h2", text: "The formats buyers usually specify" },
+      {
+        type: "p",
+        html: 'Buyers rarely purchase a marble in the abstract. They specify a format that fits the project stage. <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> are selected in bundles for distributors, fabricators and project contractors, typically in 18mm, 20mm or 30mm thicknesses, with polished or honed finishes and export packing. <a href="/products/nero-marquina-tiles/">Cut-to-size tiles</a> are fabricated in standard or custom sizes for floors, bathrooms, wall cladding and retail interiors.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-blocks/">Blocks</a> are discussed with processors and large-volume buyers who want upstream material control. Finished stonework includes <a href="/products/nero-marquina-countertops/">countertops and islands</a>, <a href="/products/nero-marquina-basin/">basins</a>, stairs, wall panels and other cut-to-size pieces made from drawings. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including usual thickness options and finish range.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-interior.webp"),
+        alt: "Nero Marquina marble feature wall and table in a luxury interior, showing deep black stone with white veining",
+      },
+      { type: "h2", text: "Where Nero Marquina marble is used" },
+      {
+        type: "p",
+        html: "The stone is chosen when a space needs a clear black field and white movement. Typical applications include feature walls, floors, bathrooms, fireplaces, hospitality interiors, kitchen islands, vanity tops and reception desks. Companion dramatic stones from the same factory, such as Grand Antique or St. Laurent, are sometimes used alongside it when a project needs a broader palette.",
+      },
+      { type: "h2", text: "How a factory order usually proceeds" },
+      {
+        type: "p",
+        html: "A reliable purchase starts with the visual target, then the format, finish and thickness. For export slab orders, bundle photos, close-up surface images, packing details and loading confirmation help both the buyer and the factory. For fabricated pieces, CAD, PDF or clear dimensions are enough to begin a quote, after which material selection, edge detail and packing can be aligned before production.",
+      },
+      {
+        type: "p",
+        html: 'If you are comparing slabs for a specific project, see our guide to <a href="/blog/how-to-select-nero-marquina-slabs/">selecting Nero Marquina slabs</a>. For custom <a href="/products/category/finished-stonework/">finished stonework</a>, or to review current material, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "What Is Nero Marquina Marble? | Black Marble with White Veins",
+    seoDescription:
+      "Nero Marquina marble is a deep black natural marble with vivid white veining. See how slabs, tiles, blocks and finished pieces are specified for luxury projects.",
+  },
   {
     slug: "how-to-select-nero-marquina-slabs",
     title: "How to Select Nero Marquina Slabs for a Premium Project",
