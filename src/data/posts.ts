@@ -34,6 +34,65 @@ export interface Post {
 const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
+
+  {
+    slug: "nero-marquina-marble-slab",
+    title: "Nero Marquina Marble Slab: Thickness, Finish and Export Supply",
+    excerpt:
+      "How a Nero Marquina marble slab is specified for export: thickness, finish, bundle packing, and what project buyers usually review before loading.",
+    category: "Buying Guide",
+    date: "2026-11-30",
+    image: img("blog/nero-marquina-marble-slab-hero.webp"),
+    imageAlt:
+      "Nero Marquina marble slab bundles standing in a factory warehouse, with deep black surfaces and white veining",
+    ogImage: img("blog/nero-marquina-marble-slab-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina marble slab is the usual export format for this deep black marble with white veining, supplied in bundles for distributors, fabricators and project contractors.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina marble slab is the usual export format for this deep black natural marble with white veining. Distributors, fabricators and project contractors typically reserve slabs in bundles, then cut them for countertops, wall panels, floors or other finished stonework. From the factory in Shuitou, Nan'an, Fujian, polished and honed material can be selected with bundle photos, packing details and loading confirmation before shipment.",
+      },
+      { type: "h2", text: "What a Nero Marquina marble slab shows you" },
+      {
+        type: "p",
+        html: 'The character of the stone is contrast: a dark field crossed by white veins that may be fine and quiet or bold and graphic. A full <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> makes that movement easier to judge than a small sample, which is why slab selection is the usual starting point for luxury interiors and architectural details. Some projects need a calmer field for large wall planes or floors, while a feature wall, fireplace or island may call for stronger vein movement.',
+      },
+      {
+        type: "p",
+        html: 'Size is described as random slabs or project-selected dimensions, depending on the stock and the layout the buyer needs. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Thickness and finish" },
+      {
+        type: "p",
+        html: "For slab supply, the usual thicknesses are 18mm, 20mm and 30mm. Finish changes how the black field and the white veins read. A polished surface deepens the color and sharpens the veining, which is why polished slabs are common in luxury interiors. A honed surface softens the reflection and can feel more at ease in bathrooms and residential floors. Slabs can also be resined and backed as required, depending on the piece and the project.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-slab-island.webp"),
+        alt: "Nero Marquina marble slab used as a polished kitchen island, showing a deep black surface with white veining",
+      },
+      { type: "h2", text: "How slabs are packed and reviewed" },
+      {
+        type: "p",
+        html: 'Export orders are packed in strong seaworthy wooden bundles, ready for container loading. Before loading, buyers can review photos and video of the selected bundles. That pre-shipment record helps both the buyer and the factory agree on the visual target, the finish and the pieces that will ship. For buyers who want upstream material control, <a href="/products/nero-marquina-blocks/">Nero Marquina blocks</a> can also be discussed by available selection and cutting plan.',
+      },
+      { type: "h2", text: "What slabs are typically used for" },
+      {
+        type: "p",
+        html: 'A slab program is often used for distributor inventory, hotel projects, <a href="/products/nero-marquina-countertops/">countertops and islands</a>, wall panels and further cut-to-size production. When a project needs finished floor or wall formats instead of full slabs, <a href="/products/nero-marquina-tiles/">cut-to-size tiles</a> can be fabricated in standard or custom sizes. Companion dramatic stones from the same factory are sometimes specified alongside Nero Marquina when a project needs a broader palette.',
+      },
+      { type: "h2", text: "Starting a factory slab order" },
+      {
+        type: "p",
+        html: 'A reliable purchase starts with the visual target, then thickness, finish and the number of bundles required. If you are comparing movement, finish and packing in more detail, see our guide to <a href="/blog/how-to-select-nero-marquina-slabs/">selecting Nero Marquina slabs</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current <a href="/products/category/slabs-and-blocks/">slabs and blocks</a>, or to send a project brief, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Slab | Thickness, Finish and Factory Supply",
+    seoDescription:
+      "A Nero Marquina marble slab is supplied in 18mm, 20mm or 30mm, polished or honed, with bundle photos and export packing from the Shuitou factory.",
+  },
   {
     slug: "what-is-nero-marquina-marble",
     title: "What Is Nero Marquina Marble?",
