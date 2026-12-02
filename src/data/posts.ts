@@ -35,6 +35,69 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-marble-countertops",
+    title: "Nero Marquina Marble Countertops: Edges, Thickness and Factory Fabrication",
+    excerpt:
+      "How Nero Marquina marble countertops are specified for kitchens, islands and vanities: thickness, edge profiles, finish, and factory fabrication from drawings.",
+    category: "Buying Guide",
+    date: "2026-12-02",
+    image: img("blog/nero-marquina-marble-countertops-hero.webp"),
+    imageAlt:
+      "Nero Marquina marble countertops as a polished kitchen island, with deep black stone and white veining in a luxury interior",
+    ogImage: img("blog/nero-marquina-marble-countertops-og.jpg"),
+    paragraphs: [
+      "Nero Marquina marble countertops are fabricated pieces of this deep black marble with white veining, cut and finished for kitchens, islands, vanity tops and reception desks.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble countertops are fabricated pieces of this deep black natural marble with white veining, cut and finished for kitchens, islands, vanity tops and reception desks. From the factory in Shuitou, Nan'an, Fujian, they are made to drawings — including edge profiles, sink cutouts and matching backsplash pieces — so designers and project buyers can specify a finished worktop rather than only a slab bundle.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina marble countertops" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. On a worktop, that contrast becomes the main surface of a kitchen or bathroom, which is why a full slab review still matters before fabrication. A small sample is useful for color, but the layout of an island or a long run of counters should be planned from the actual slab movement, especially when a waterfall edge or a bookmatched pair is part of the design.",
+      },
+      {
+        type: "p",
+        html: 'When a project only needs material for later cutting, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. Finished countertops are the usual choice when the drawing is already set — kitchen islands, vanity tops, reception desks and dining tables — and when edge work, sink openings and thickness have to be controlled at the factory. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Thickness, edges and finish" },
+      {
+        type: "p",
+        html: 'For fabricated <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>, the usual thicknesses are 20mm and 30mm, with a laminated build-up when the design calls for a thicker edge. Edge work can be eased, bevel, bullnose, mitered or a custom profile, including waterfall and mitered edges. Sink cutouts and matching backsplash pieces can be prepared with the same lot of stone.',
+      },
+      {
+        type: "p",
+        html: 'Finish changes how the black field and the white veins read on a horizontal surface. A polished face deepens the color and sharpens the veining, which is why polished countertops are often chosen for kitchens and formal interiors. A honed surface softens the reflection and is frequently specified for bathrooms and quieter residential work. Because marble is a natural stone, the surface still needs ordinary care in a kitchen or wet room; the choice between Nero Marquina and a harder stone for heavy-use counters is covered in our note on <a href="/blog/marble-vs-granite-for-black-stone-countertops/">marble versus granite for black stone countertops</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-countertops-edge.webp"),
+        alt: "Custom Nero Marquina marble countertop with a waterfall edge on a factory work table, showing the black marble field and white veins",
+      },
+      { type: "h2", text: "Islands, vanities and other finished pieces" },
+      {
+        type: "p",
+        html: 'Typical applications include kitchen islands, countertops, vanity tops, reception desks and dining tables. A worktop can also sit alongside other <a href="/products/category/finished-stonework/">finished stonework</a> from the same factory — <a href="/products/nero-marquina-tiles/">tiles</a> or <a href="/products/nero-marquina-basin/">basins</a> — when a room needs the same black marble across more than one element.',
+      },
+      { type: "h2", text: "How the factory works from drawings" },
+      {
+        type: "p",
+        html: 'Buyers can send CAD, PDF or shop drawings for a project-by-project fabrication quote. Before production, the usual points to align on are material selection, finish, thickness, edge detail, cutouts and packing. Processing includes cutting, polishing, drilling and dry layout, so joints and openings can be checked before the pieces leave the factory in Shuitou.',
+      },
+      {
+        type: "p",
+        html: 'For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. If you are still selecting raw material, see our guide to <a href="/blog/nero-marquina-marble-slab/">Nero Marquina marble slabs</a>, or the earlier note on <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a>. For other custom pieces, see <a href="/blog/factory-fabrication-for-custom-stone-projects/">what the factory can fabricate</a>. To review current countertop work or to send drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Countertops | Edges, Thickness and Fabrication",
+    seoDescription:
+      "Custom Nero Marquina marble countertops, kitchen islands and vanity tops, fabricated to drawings in Shuitou with specified thickness, edges and finish.",
+  },
+
+
+  {
     slug: "nero-marquina-tiles",
     title: "Nero Marquina Tiles: Sizes, Finishes and Project Uses",
     excerpt:
