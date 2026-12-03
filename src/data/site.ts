@@ -13,7 +13,7 @@ export const site = {
   region: "Fujian",
   country: "CN",
   /** Date this source revision last changed visible pages and metadata. */
-  contentUpdated: "2026-12-02",
+  contentUpdated: "2026-12-03",
   ogImage: "/og/nero-marquina-og.jpg",
   ogImageAlt: "Nero Marquina black marble slabs in the Shuitou factory warehouse",
 } as const;

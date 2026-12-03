@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-blocks",
+    title: "Nero Marquina Blocks: Selection, Cutting Plans and Export Supply",
+    excerpt:
+      "How Nero Marquina blocks are specified for slab processors and large-volume buyers: selection, cutting plans, documentation, and loading before shipment.",
+    category: "Buying Guide",
+    date: "2026-12-03",
+    image: img("blog/nero-marquina-blocks-hero.webp"),
+    imageAlt:
+      "Nero Marquina blocks of deep black marble with white veining staged in a factory yard for inspection",
+    ogImage: img("blog/nero-marquina-blocks-og.jpg"),
+    paragraphs: [
+      "Nero Marquina blocks are selected black marble blocks and quarry material supplied to slab processors and large-volume buyers who want upstream control of the stone.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina blocks are selected pieces of this deep black natural marble with white veining, offered as raw or saw-cut blocks rather than finished slabs or tiles. From the factory in Shuitou, Nan'an, Fujian, they are discussed by available selection, cutting plan and project target, so stone factories and importers can review material before it is sawn into slabs.",
+      },
+      { type: "h2", text: "Why buyers source Nero Marquina blocks" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. Buying in block form gives processors and large-volume buyers earlier control over how that movement is opened, how slabs are planned, and how inventory is built for later fabrication.",
+      },
+      {
+        type: "p",
+        html: 'Block supply is the usual starting point when the buyer will cut the stone themselves — slab production, wholesale inventory, large projects, or a local fabrication yard. When the project already needs finished surfaces, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the more direct route. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Selection, stock and cutting plans" },
+      {
+        type: "p",
+        html: 'Selection of <a href="/products/nero-marquina-blocks/">Nero Marquina blocks</a> is subject to available quarry and factory stock. The usual points to align on are the visual target, the cutting plan, and the intended use of the material after sawing. A raw block keeps the stone closed until it is opened at the buyer\'s yard or a nominated saw; saw-cut faces can be prepared when a buyer wants to inspect the field and the veins before committing to a production run.',
+      },
+      {
+        type: "p",
+        html: 'Because the stone is natural, the movement inside a block cannot be judged from a small tile sample alone. Inspection photos — and, where useful, videos — of the available blocks are part of the usual review, especially when a cutting plan has to match a later slab or project requirement. Related material in the <a href="/products/category/slabs-and-blocks/">slabs and blocks</a> category can be discussed together when an order mixes upstream blocks with finished slab bundles.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-blocks-sawcut.webp"),
+        alt: "Saw-cut face of a Nero Marquina block showing the black marble field and white veins before slab production",
+      },
+      { type: "h2", text: "Documentation and loading" },
+      {
+        type: "p",
+        html: "Before shipment, buyers can review photos, videos and loading details. Loading can be discussed as container or bulk shipment, depending on the volume and the receiving yard. Direct communication before purchase is the usual way to confirm which blocks are available and how they will be packed and documented for export from Shuitou.",
+      },
+      { type: "h2", text: "When finished slabs may be the better starting point" },
+      {
+        type: "p",
+        html: 'Blocks suit processors and importers who will saw the stone themselves. If the next step is already a polished or honed bundle for a project or a distributor warehouse, see our guide to <a href="/blog/nero-marquina-marble-slab/">Nero Marquina marble slabs</a>, or the earlier note on <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current block availability or to send a cutting plan and target, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Blocks | Selection, Cutting Plans and Export",
+    seoDescription:
+      "Nero Marquina blocks for slab processors and importers: how selection, cutting plans, photos and loading are reviewed before factory shipment from Shuitou.",
+  },
+  {
     slug: "nero-marquina-marble-countertops",
     title: "Nero Marquina Marble Countertops: Edges, Thickness and Factory Fabrication",
     excerpt:
