@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-bathroom",
+    title: "Nero Marquina Bathroom: Vanities, Basins, Walls and Floors",
+    excerpt:
+      "How a Nero Marquina bathroom is specified as a coordinated room: custom basins, vanity tops, wall and floor tiles, finishes, and factory fabrication from drawings.",
+    category: "Buying Guide",
+    date: "2026-12-04",
+    image: img("blog/nero-marquina-bathroom-hero.webp"),
+    imageAlt:
+      "Nero Marquina bathroom with a polished black marble vanity and white veining in a luxury interior",
+    ogImage: img("blog/nero-marquina-bathroom-og.jpg"),
+    paragraphs: [
+      "Nero Marquina bathrooms use this deep black marble with white veining across basins, vanity tops, wall cladding and floors, coordinated from one factory selection.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina bathrooms are rooms finished in this deep black natural marble with white veining — basins, vanity tops, wall planes and floors that can be coordinated from the same selection. From the factory in Shuitou, Nan'an, Fujian, the pieces are made to drawings, so designers and project buyers can specify a complete bathroom rather than sourcing each element separately.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina bathrooms" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. In a bathroom, that contrast becomes the room itself — a vanity top, a basin, a shower wall or a floor — which is why a consistent selection matters more than a single sample tile. A small sample is useful for color, but the layout of a long vanity, a feature wall or a bookmatched pair should be planned from the actual slab or batch movement.",
+      },
+      {
+        type: "p",
+        html: 'When a project only needs modular wall or floor coverage, a <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> program may be the more direct starting point. A full bathroom specification is the usual choice when basins, vanity tops and cladding have to read as one lot — luxury bathrooms, hotel suites, powder rooms and showroom displays. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Basins and vanity tops" },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-basin/">Nero Marquina basins</a> are fabricated pieces — rectangular, round or a custom shape — cut by CNC and finished by hand, with custom dimensions accepted from drawings. Custom drainage and integrated vanity details can be prepared with the same stone as the deck. Vanity tops follow the same fabrication route as other <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>, including thickness, edge profiles and cutouts, so the basin and the surrounding top can be planned together.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-bathroom-basin.webp"),
+        alt: "Custom Nero Marquina basin cut into a matching black marble vanity top, showing white veining through the bowl",
+      },
+      { type: "h2", text: "Walls, floors and finish" },
+      {
+        type: "p",
+        html: 'Wall cladding and bathroom floors are typically supplied as <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> in standard or custom formats, or as larger panels when a more continuous plane is required. Finish changes how the black field and the white veins read in a wet room. A polished face deepens the color and sharpens the veining, which is often chosen for vanity tops, basins and formal wall planes. A honed surface softens the reflection and is frequently specified for bathroom floors and quieter residential work.',
+      },
+      {
+        type: "p",
+        html: 'Standard tile sizes include 300x300, 600x600 and 600x1200mm, with custom formats available when the drawing calls for them. Usual tile thicknesses are 10mm, 12mm, 15mm and 18mm. These formats, and the usual polished, honed and tumbled finishes, are set out on the tile product page. Bookmatched wall panels can be discussed when a feature plane needs a mirrored vein layout rather than a repeating tile module. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be specified together when a room mixes basins, vanity tops and cut-to-size cladding.',
+      },
+      { type: "h2", text: "Coordinating the room from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, sizes and the visual blend of the batch, so the basin, vanity and surrounding tiles read as one selection. For modular wall and floor formats, see our guide to <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>. Vanity thickness, edges and cutouts are covered in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current basin and bathroom formats or to send drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Bathroom | Vanities, Basins and Walls",
+    seoDescription:
+      "How Nero Marquina bathrooms are specified: custom basins, vanity tops, wall and floor tiles, finishes and factory coordination from Shuitou.",
+  },
+  {
     slug: "nero-marquina-blocks",
     title: "Nero Marquina Blocks: Selection, Cutting Plans and Export Supply",
     excerpt:
