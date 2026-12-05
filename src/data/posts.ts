@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-flooring",
+    title: "Nero Marquina Flooring: Tiles, Finish and Project Specification",
+    excerpt:
+      "How Nero Marquina flooring is specified for lobbies, hotels and homes: tile sizes, thickness, honed or polished finish, and factory packing from Shuitou.",
+    category: "Buying Guide",
+    date: "2026-12-05",
+    image: img("blog/nero-marquina-flooring-hero.webp"),
+    imageAlt:
+      "Nero Marquina flooring in a luxury lobby, with large polished black marble tiles and white veining",
+    ogImage: img("blog/nero-marquina-flooring-og.jpg"),
+    paragraphs: [
+      "Nero Marquina flooring uses this deep black marble with white veining as a floor surface, typically supplied as cut-to-size tiles from the factory in Shuitou.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina flooring is this deep black natural marble with white veining, used as a floor surface in lobbies, hotel corridors, retail interiors, bathrooms and homes. From the factory in Shuitou, Nan'an, Fujian, it is usually supplied as cut-to-size tiles in standard or custom formats, so designers and project buyers can specify a consistent module for a large floor rather than cutting on site from full slabs.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina flooring" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. On a floor, that contrast becomes the base of the room, which is why the overall blend of a production batch matters as much as a single sample. A small sample is useful for color, but a lobby, corridor or open residential floor should be reviewed for how the veining reads across many tiles.",
+      },
+      {
+        type: "p",
+        html: 'When a project needs large, continuous planes or bookmatched feature surfaces, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. Flooring is the usual choice when the layout is modular — hotel corridors, lobby floors, retail floors, bathroom floors and residential renovation — and when size, thickness, edge and finish have to stay consistent across a large area. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Tile sizes, thickness and edges" },
+      {
+        type: "p",
+        html: 'Most Nero Marquina flooring is fabricated as <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a>. Standard sizes include 300x300, 600x600 and 600x1200mm, with custom formats available when the drawing calls for them. Usual tile thicknesses are 10mm, 12mm, 15mm and 18mm. Edges can be straight, bevel, eased or a custom profile, and packing is in crates with protective separation. Project-specific tolerance can be agreed before the crates leave the factory.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-flooring-tiles.webp"),
+        alt: "Close-up of Nero Marquina flooring tiles with deep black marble, white veining and tight joints",
+      },
+      { type: "h2", text: "Honed or polished floors" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read underfoot, and how much the floor reflects light. A polished face deepens the color and sharpens the veining, which is often chosen for formal lobbies and luxury interiors where a reflective floor is part of the design. A honed surface softens the reflection and is frequently specified for bathroom floors, residential work and quieter circulation spaces. Tumbled finishes can also be discussed when a softer edge and a less formal floor are required.",
+      },
+      {
+        type: "p",
+        html: "Because marble is a natural stone, a floor still needs ordinary care in wet rooms and high-traffic interiors. The choice of finish should be made with the use of the space in mind, then reviewed on the actual production batch rather than on a single sample tile alone.",
+      },
+      { type: "h2", text: "Coordinating floors with walls and rooms" },
+      {
+        type: "p",
+        html: 'A floor can be specified with matching wall cladding or bathroom pieces from the same selection, so the black field and the white veins read as one lot. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a room mixes floors, wall tiles, vanity tops or basins. For a complete wet-room specification, see our guide to a <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a>. Tile formats and packing are covered in more detail in the note on <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current flooring formats or to send a layout, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Flooring | Tiles, Finish and Factory Supply",
+    seoDescription:
+      "How Nero Marquina flooring is specified for lobbies, hotels and homes: tile sizes, honed or polished finish, thickness and factory packing from Shuitou.",
+  },
+  {
     slug: "nero-marquina-bathroom",
     title: "Nero Marquina Bathroom: Vanities, Basins, Walls and Floors",
     excerpt:
