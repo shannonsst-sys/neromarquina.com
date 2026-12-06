@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-kitchen",
+    title: "Nero Marquina Kitchen: Islands, Countertops, Backsplashes and Floors",
+    excerpt:
+      "How a Nero Marquina kitchen is specified as a coordinated room: islands, countertops, backsplashes and floors, finishes, and factory fabrication from drawings.",
+    category: "Buying Guide",
+    date: "2026-12-06",
+    image: img("blog/nero-marquina-kitchen-hero.webp"),
+    imageAlt:
+      "Nero Marquina kitchen with a polished black marble island and white veining in a luxury interior",
+    ogImage: img("blog/nero-marquina-kitchen-og.jpg"),
+    paragraphs: [
+      "Nero Marquina kitchens use this deep black marble with white veining across islands, countertops, backsplashes and floors, coordinated from one factory selection.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina kitchen is a room finished in this deep black natural marble with white veining — worktops, islands, backsplashes and, where the layout calls for it, floors that can be coordinated from the same selection. From the factory in Shuitou, Nan'an, Fujian, the pieces are made to drawings, so designers and project buyers can specify a complete kitchen rather than sourcing each surface separately.",
+      },
+      { type: "h2", text: "Why projects specify a Nero Marquina kitchen" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. In a kitchen, that contrast becomes the main working surface and often the visual centre of the house or hospitality space, which is why a consistent selection matters more than a single sample. A small sample is useful for color, but the layout of an island, a long run of counters or a bookmatched pair should be planned from the actual slab movement.",
+      },
+      {
+        type: "p",
+        html: 'When a project only needs material for later cutting, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A full kitchen specification is the usual choice when islands, countertops and matching backsplash pieces have to read as one lot — villas, apartments, show kitchens and hospitality interiors. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Islands, countertops and backsplashes" },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-countertops/">Nero Marquina countertops and islands</a> are fabricated to drawings, including edge profiles, sink cutouts and matching backsplash pieces. Usual worktop thicknesses are 20mm and 30mm, with a laminated build-up when a thicker edge is required. Edges can be eased, bevel, bullnose, mitered or a custom profile. Waterfall and mitered edges are often discussed when an island needs the veining to turn down the sides. Processing includes cutting, polishing, drilling and dry layout, and CAD, PDF or shop drawings are accepted before production.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-kitchen-island.webp"),
+        alt: "Close-up of a Nero Marquina kitchen island with a waterfall edge, deep black marble and white veining",
+      },
+      { type: "h2", text: "Floors and finish in a kitchen" },
+      {
+        type: "p",
+        html: 'Kitchen floors, and wall planes next to the worktops, can be supplied as <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> in standard or custom formats, or as larger panels when a more continuous plane is required. Finish changes how the black field and the white veins read under kitchen light. A polished face deepens the color and sharpens the veining, which is often chosen for islands, countertops and formal interiors. A honed surface softens the reflection and is frequently specified for quieter residential work and for floors. Leathered or brushed finishes can also be discussed when a softer touch is required.',
+      },
+      {
+        type: "p",
+        html: "Because marble is a natural stone, a kitchen still needs ordinary care around acid, oil and standing water. The choice of finish should be made with the use of the space in mind, then reviewed on the actual production slabs or tiles rather than on a single sample alone.",
+      },
+      { type: "h2", text: "Coordinating the room from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, thicknesses, edges and the visual blend of the batch, so the island, surrounding counters and any kitchen floor or backsplash read as one selection. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a project mixes worktops with cut-to-size cladding. Thickness, edges and cutouts are covered in more detail in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>. For kitchen or adjacent floors, see the guide to <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>, and for modular formats, the note on <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current kitchen formats or to send drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Kitchen | Islands, Countertops and Floors",
+    seoDescription:
+      "How a Nero Marquina kitchen is specified: islands, countertops, backsplashes and floors, finishes, and factory fabrication from Shuitou.",
+  },
+  {
     slug: "nero-marquina-flooring",
     title: "Nero Marquina Flooring: Tiles, Finish and Project Specification",
     excerpt:
