@@ -35,6 +35,67 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-wall-cladding",
+    title: "Nero Marquina Wall Cladding: Panels, Finish and Project Specification",
+    excerpt:
+      "How Nero Marquina wall cladding is specified for lobbies, feature walls and interiors: tiles and panels, finish, bookmatching, and factory fabrication from Shuitou.",
+    category: "Buying Guide",
+    date: "2026-12-07",
+    image: img("blog/nero-marquina-wall-cladding-hero.webp"),
+    imageAlt:
+      "Nero Marquina wall cladding on a luxury lobby feature wall, deep black marble with white veining",
+    ogImage: img("blog/nero-marquina-wall-cladding-og.jpg"),
+    paragraphs: [
+      "Nero Marquina wall cladding uses this deep black marble with white veining as tiles or larger panels, selected and fabricated so a feature wall or lobby plane reads as one lot.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina wall cladding program finishes a wall plane in this deep black natural marble with white veining — as modular tiles, larger cut-to-size panels, or bookmatched slab faces, depending on the scale of the surface. From the factory in Shuitou, Nan'an, Fujian, the pieces are made to drawings, so designers and project buyers can specify a coordinated wall rather than mixing unmatched lots on site.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina wall cladding" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. On a wall, that contrast becomes a vertical plane in a lobby, a hotel corridor, a retail interior or a residential feature wall, which is why a consistent selection matters more than a single sample. A small sample is useful for color, but the layout of a bookmatched pair or a long run of panels should be planned from the actual slab movement.",
+      },
+      {
+        type: "p",
+        html: 'When a project only needs material for later cutting, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A wall-cladding specification is the usual choice when lobby walls, feature walls or cut-to-size panels have to read as one lot. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Tiles, panels and formats" },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> are a common format for wall cladding in bathrooms, corridors and boutique interiors. Standard sizes include 300x300, 600x600 and 600x1200mm, with custom sizes available. Usual tile thicknesses are 10mm, 12mm, 15mm and 18mm, with straight, bevel, eased or custom edges. Tolerance can be controlled to the project requirement before packing, and tiles are packed in crates with protective separation.',
+      },
+      {
+        type: "p",
+        html: "Larger wall panels, including faces cut from slabs, are often specified when a more continuous plane is required — hotel lobbies, reception walls and feature walls where fewer joints are preferred. Slab thicknesses commonly used for wall work include 18mm, 20mm and 30mm; the material is also supplied at 16mm or a custom thickness when the project calls for it. Shop drawings, CAD or PDF layouts can be used to plan panel sizes, joint layout and any bookmatched pairs before production.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-wall-cladding-panels.webp"),
+        alt: "Close-up of bookmatched Nero Marquina wall cladding panels, deep black marble with mirrored white veining",
+      },
+      { type: "h2", text: "Finish, bookmatching and light" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read under interior light. A polished face deepens the color and sharpens the veining, which is often chosen for formal lobbies and feature walls. A honed surface softens the reflection and is frequently specified for quieter residential work and for walls that should not glare. Leathered or brushed finishes can also be discussed when a softer touch is required; tiles may also be supplied tumbled, or with a chamfered edge, when that detail is part of the design.",
+      },
+      {
+        type: "p",
+        html: "Bookmatching can be requested so adjacent panels mirror the veining across a joint, which is often discussed for a single feature wall or a pair of large faces. Because marble is a natural stone, the exact movement varies from slab to slab, and the layout should be reviewed on the actual production pieces rather than on a sample alone.",
+      },
+      { type: "h2", text: "Coordinating a wall from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, thicknesses, edges and the visual blend of the batch, so a run of wall tiles or panels reads as one selection. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a project mixes wall cladding with floors, basins or other cut-to-size work. Modular formats are covered in more detail in the note on <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>. For adjacent floors, see the guide to <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>, and for bathroom walls, the note on a <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current wall formats or to send drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Wall Cladding | Panels, Finish and Factory Supply",
+    seoDescription:
+      "How Nero Marquina wall cladding is specified: tiles and panels, finish, bookmatching, and factory fabrication from Shuitou for lobbies and feature walls.",
+  },
+  {
     slug: "nero-marquina-kitchen",
     title: "Nero Marquina Kitchen: Islands, Countertops, Backsplashes and Floors",
     excerpt:
