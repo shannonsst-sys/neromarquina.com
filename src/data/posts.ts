@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-basin",
+    title: "Nero Marquina Basin: Shapes, Drainage and Factory Fabrication",
+    excerpt:
+      "How a Nero Marquina basin is specified as a fabricated piece: rectangular, round or custom shapes, drainage, finish, and individual crate packing from the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-08",
+    image: img("blog/nero-marquina-basin-hero.webp"),
+    imageAlt:
+      "Nero Marquina basin in a luxury bathroom, a polished black marble basin with white veining set into a matching vanity",
+    ogImage: img("blog/nero-marquina-basin-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina basin is a fabricated piece of this deep black natural marble with white veining, made for luxury bathrooms, powder rooms and hotel suites.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina basin is a fabricated bathroom piece cut from this deep black natural marble with white veining. It can be a rectangular bowl, a round bowl or a custom shape, and it is often planned with the vanity top around it so the stone reads as one selection. From the factory in Shuitou, Nan'an, Fujian, basins are made to drawings, so designers, contractors and private projects can review the shape, the drainage and the finish before the piece is packed.",
+      },
+      { type: "h2", text: "Why projects specify a Nero Marquina basin" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. On a basin, that contrast becomes a sculptural detail in a bathroom, a powder room or a hotel suite, which is why the movement through the bowl matters as much as the color of a small sample. A sample is useful for tone, but the layout of the veins across the basin walls and the surrounding deck should be reviewed on the production piece.",
+      },
+      {
+        type: "p",
+        html: 'The <a href="/products/nero-marquina-basin/">Nero Marquina basin</a> product page describes these fabricated basins and vanity elements for luxury bathrooms and hospitality suites. When a project is planning the whole room — basin, vanity top, walls and floor together — the note on a <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a> covers that coordinated specification. The <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page summarizes the material itself, including the usual finish range and the other formats in which it is supplied.',
+      },
+      { type: "h2", text: "Shapes, CNC cutting and hand finishing" },
+      {
+        type: "p",
+        html: "Shapes supplied for a Nero Marquina basin include rectangular, round or custom forms. Fabrication uses CNC cutting and hand finishing, and custom dimensions are accepted from drawings. CAD, PDF or clear dimensions can be used to set the bowl size, the rim and how the basin meets the deck before production starts.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-basin-detail.webp"),
+        alt: "Close-up of a Nero Marquina basin bowl, deep black marble with white veining across the basin walls and rim",
+      },
+      { type: "h2", text: "Drainage, vanity details and finish" },
+      {
+        type: "p",
+        html: 'Custom drainage and integrated vanity details can be prepared with the same stone as the deck, so the basin and the surrounding top can be planned together. Vanity tops follow the same fabrication route as other <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>, including thickness, edge profiles and cutouts. Finish changes how the black field and the white veins read under bathroom light. A polished face deepens the color and sharpens the veining, which is often chosen for basins and vanity tops in formal interiors. A honed surface softens the reflection and is frequently specified when a quieter touch is required.',
+      },
+      {
+        type: "p",
+        html: "Because marble is a natural stone, the exact movement varies from piece to piece. The drainage position, the rim profile and the relationship between the bowl and the vanity deck should be confirmed on the drawing, then reviewed on the actual production basin rather than on a sample alone.",
+      },
+      { type: "h2", text: "Packing and coordinating the basin from one factory" },
+      {
+        type: "p",
+        html: 'Basins are packed in an individual protective crate. Before shipment, buyers can review photos and agree the shape, finish and the visual blend of the stone, so the basin and any matching vanity or wall pieces read as one selection. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a project mixes a basin with vanity tops or cut-to-size cladding. Modular wall and floor formats are covered in the note on <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>, and vanity thickness, edges and cutouts are covered in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current basin formats or to send drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Basin | Shapes, Drainage and Factory Fabrication",
+    seoDescription:
+      "How a Nero Marquina basin is specified: rectangular, round or custom shapes, drainage, finish and factory fabrication from Shuitou.",
+  },
+  {
     slug: "nero-marquina-wall-cladding",
     title: "Nero Marquina Wall Cladding: Panels, Finish and Project Specification",
     excerpt:
