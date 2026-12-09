@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-fireplace",
+    title: "Nero Marquina Fireplace: Surrounds, Slabs and Factory Fabrication",
+    excerpt:
+      "How a Nero Marquina fireplace is specified: surround pieces, slab selection, finish and bookmatching, and factory fabrication from drawings at the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-09",
+    image: img("blog/nero-marquina-fireplace-hero.webp"),
+    imageAlt:
+      "Nero Marquina fireplace in a luxury living room, a polished black marble surround with white veining above a linear firebox",
+    ogImage: img("blog/nero-marquina-fireplace-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina fireplace uses this deep black marble with white veining as a surround, mantel or feature wall, cut to drawings at the Shuitou factory.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina fireplace is a surround, mantel or feature wall finished in this deep black natural marble with white veining. The stone can be planned as a set of cut-to-size pieces — jambs, a lintel or mantel shelf, and a hearth — or as a larger slab face around the firebox. From the factory in Shuitou, Nan'an, Fujian, those pieces are made to drawings, so designers and project buyers can review the layout, the finish and the vein movement before the order is packed.",
+      },
+      { type: "h2", text: "Why projects specify a Nero Marquina fireplace" },
+      {
+        type: "p",
+        html: "The visual character is the same as the stone in slab form: a dark field crossed by white veins that may be fine and quiet or bold and graphic. Around a fireplace, that contrast becomes the focal plane of a living room, a hotel lounge or a villa interior, which is why the movement across the surround matters as much as the color of a small sample. A sample is useful for tone, but the layout of the jambs, the mantel and any bookmatched faces should be planned from the actual slab movement.",
+      },
+      {
+        type: "p",
+        html: 'Fireplaces are listed among the applications on the <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> product page, alongside feature walls, floors, bathrooms and hospitality interiors. When a project only needs material for later cutting, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A fireplace specification is the usual choice when the surround pieces have to be cut and finished to a drawing so the stone reads as one selection.',
+      },
+      { type: "h2", text: "Surrounds, slabs and cut-to-size pieces" },
+      {
+        type: "p",
+        html: 'Slab thicknesses include 16mm, 18mm, 20mm, 30mm or a custom thickness. Fireplace surrounds are often prepared as cut-to-size pieces from the same selection, so the jambs, the shelf and the hearth can be coordinated. Shop drawings, CAD or PDF layouts can be used to set piece sizes, joint positions and edge details before production. Related cut-to-size work, including stair pieces and wall panels, follows the same drawings-based route described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-fireplace-detail.webp"),
+        alt: "Close-up of a Nero Marquina fireplace surround, polished black marble with white veining across the mantel and jamb",
+      },
+      { type: "h2", text: "Finish, veining and bookmatching" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read under living-room light. A polished face deepens the color and sharpens the veining, which is often chosen for a formal fireplace wall. A honed surface softens the reflection. Leathered or brushed finishes can also be discussed when a quieter touch is required, and bookmatching can be requested so adjacent faces mirror the veining across a joint.",
+      },
+      {
+        type: "p",
+        html: "Because marble is a natural stone, the exact movement varies from slab to slab. The relationship between the firebox opening, the mantel and the surrounding wall should be confirmed on the drawing, then reviewed on the actual production pieces rather than on a sample alone.",
+      },
+      { type: "h2", text: "Coordinating a fireplace from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, thicknesses, edges and the visual blend of the batch, so a set of surround pieces reads as one selection. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a project mixes a fireplace with wall cladding or other cut-to-size work. Larger wall planes are covered in the note on <a href="/blog/nero-marquina-wall-cladding/">Nero Marquina wall cladding</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current slab selection or to send drawings for a fireplace surround, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Fireplace | Surrounds, Slabs and Factory Fabrication",
+    seoDescription:
+      "How a Nero Marquina fireplace is specified: surround pieces, slab selection, finish and bookmatching, and factory fabrication from drawings in Shuitou.",
+  },
+  {
     slug: "nero-marquina-basin",
     title: "Nero Marquina Basin: Shapes, Drainage and Factory Fabrication",
     excerpt:

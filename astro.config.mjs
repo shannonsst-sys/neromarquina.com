@@ -2,7 +2,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { readFile, writeFile } from "node:fs/promises";
 
-const LASTMOD = "2026-12-08";
+const LASTMOD = "2026-12-09";
 
 function sitemapXml() {
   return {
