@@ -18,6 +18,7 @@ const routes = [
   "/blog/nero-marquina-kitchen/",
   "/blog/nero-marquina-marble-countertops/",
   "/blog/nero-marquina-marble-slab/",
+  "/blog/nero-marquina-stairs/",
   "/blog/nero-marquina-tiles/",
   "/blog/nero-marquina-wall-cladding/",
   "/blog/what-is-nero-marquina-marble/",
@@ -76,7 +77,7 @@ const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[
 assert.equal(locs.length, routes.length, `sitemap has ${locs.length} urls`);
 for (const route of routes) {
   assert.ok(locs.includes(`https://neromarquina.com${route}`), route);
-  assert.ok(sitemap.includes("<lastmod>2026-12-09</lastmod>"));
+  assert.ok(sitemap.includes("<lastmod>2026-12-10</lastmod>"));
 }
 
 const robots = await readFile(path.join(root, "robots.txt"), "utf8");
