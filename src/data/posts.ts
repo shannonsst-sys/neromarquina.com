@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-vanity-tops",
+    title: "Nero Marquina Vanity Tops: Sink Cutouts, Edges and Factory Fabrication",
+    excerpt:
+      "How Nero Marquina vanity tops are specified: sink cutouts, edges, thickness, finish and factory fabrication from the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-11",
+    image: img("blog/nero-marquina-vanity-tops-hero.webp"),
+    imageAlt:
+      "Nero Marquina vanity top in a luxury bathroom, polished black marble with white veining, undermount basin and brass faucet",
+    ogImage: img("blog/nero-marquina-vanity-tops-og.jpg"),
+    paragraphs: [
+      "Nero Marquina vanity tops use this deep black marble with white veining for bathroom vanity surfaces made to drawings at the Shuitou factory.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina vanity tops are bathroom vanity surfaces fabricated from this deep black natural marble with white veining. Each top is planned from a selected slab, so the color, finish and vein movement across the surface can be reviewed before the order is packed. From the factory in Shuitou, Nan'an, Fujian, vanity tops are made to drawings, which lets designers, contractors and project buyers confirm dimensions, sink cutouts and edge details before production.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina vanity tops" },
+      {
+        type: "p",
+        html: "A vanity top is often the surface a guest sees first in a bathroom, powder room or hotel suite. The contrast between the black field and the white veins gives the piece a clear focal point, whether the veining is fine and quiet or bold and graphic. Because marble is a natural stone, the exact movement varies from slab to slab, so the layout of the top should be planned from the actual slab rather than from a small sample alone.",
+      },
+      {
+        type: "p",
+        html: 'Vanity tops are listed among the fabricated pieces on the <a href="/products/nero-marquina-countertops/">Nero Marquina countertops and islands</a> page, alongside kitchen islands, reception desks and dining tables. When a project only needs material for later cutting by a local fabricator, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A finished vanity top is the usual choice when the stone has to be cut, drilled and finished to a drawing before it ships.',
+      },
+      { type: "h2", text: "Sink cutouts, edges and thickness" },
+      {
+        type: "p",
+        html: 'The factory fabricates finished stonework to drawings, including edge profiles, sink cutouts and matching backsplash pieces. Shop drawings, CAD or PDF layouts can be used to set the top size, the basin position, faucet holes and the backsplash height. Edge options include eased, bevel, bullnose, mitered or custom profiles, and a mitered edge or laminated build-up can be used when the front of the vanity should look thicker. Finished pieces are offered in 20mm and 30mm thickness or with a laminated build-up. The same drawings-based route is described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-vanity-tops-detail.webp"),
+        alt: "Close-up of a Nero Marquina vanity top edge and basin cutout, polished black marble with white veining",
+      },
+      { type: "h2", text: "Basin choice, finish and vein movement" },
+      {
+        type: "p",
+        html: 'A vanity top can be planned with an undermount or top-mounted basin, or coordinated with a fabricated stone basin. Rectangular, round and custom basins, together with integrated vanity details, are described on the <a href="/products/nero-marquina-basin/">Nero Marquina basin</a> page. Ordering the top and the basin from one factory makes it easier to review how the two pieces sit together.',
+      },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read on a vanity. A polished face deepens the color and sharpens the veining. A honed surface softens the reflection. The cutout position should be confirmed on the drawing, then reviewed on the actual production piece so the veining around the basin reads as intended.",
+      },
+      { type: "h2", text: "Coordinating a vanity from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, thickness, edges and cutouts, so the vanity top, backsplash and any matching wall or floor pieces read as one selection. A vanity is usually part of a wider bathroom scheme; walls, floors and basins are covered in the note on <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathrooms</a>. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current slab selection or to send drawings for vanity tops, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Vanity Tops | Sink Cutouts, Edges and Fabrication",
+    seoDescription:
+      "How Nero Marquina vanity tops are specified: sink cutouts, edges, thickness, finish and factory fabrication from the Shuitou factory in Fujian.",
+  },
+  {
     slug: "nero-marquina-stairs",
     title: "Nero Marquina Stairs: Treads, Risers and Factory Fabrication",
     excerpt:
