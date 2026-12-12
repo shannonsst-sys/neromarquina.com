@@ -35,6 +35,63 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-dining-tables",
+    title: "Nero Marquina Dining Tables: Tops, Edges and Factory Fabrication",
+    excerpt:
+      "How Nero Marquina dining tables are specified: top size, edges, thickness, finish and factory fabrication from the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-12",
+    image: img("blog/nero-marquina-dining-tables-hero.webp"),
+    imageAlt:
+      "Nero Marquina dining table in a luxury dining room, polished black marble top with white veining and a thick stone base",
+    ogImage: img("blog/nero-marquina-dining-tables-og.jpg"),
+    paragraphs: [
+      "Nero Marquina dining tables use this deep black marble with white veining for dining tops made to drawings at the Shuitou factory.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina dining tables are dining tops fabricated from this deep black natural marble with white veining. Each top is planned from a selected slab, so the color, finish and vein movement across the surface can be reviewed before the order is packed. From the factory in Shuitou, Nan'an, Fujian, dining tables are made to drawings, which lets designers, contractors and project buyers confirm the top size, edge profile and thickness before production.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina dining tables" },
+      {
+        type: "p",
+        html: "A dining table is often the piece a guest sees first in a dining room, villa or private residence. The contrast between the black field and the white veins gives the top a clear focal point, whether the veining is fine and quiet or bold and graphic. Because marble is a natural stone, the exact movement varies from slab to slab, so the layout of the top should be planned from the actual slab rather than from a small sample alone.",
+      },
+      {
+        type: "p",
+        html: 'Dining tables are listed among the fabricated pieces on the <a href="/products/nero-marquina-countertops/">Nero Marquina countertops and islands</a> page, alongside kitchen islands, vanity tops and reception desks. When a project only needs material for later cutting by a local fabricator, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A finished dining top is the usual choice when the stone has to be cut and finished to a drawing before it ships.',
+      },
+      { type: "h2", text: "Top size, edges and thickness" },
+      {
+        type: "p",
+        html: 'The factory fabricates finished stonework to drawings, including edge profiles and custom dimensions. Shop drawings, CAD or PDF layouts can be used to set the top size and the edge detail. Edge options include eased, bevel, bullnose, mitered or custom profiles, and a mitered edge or laminated build-up can be used when the edge of the dining top should look thicker. Finished pieces are offered in 20mm and 30mm thickness or with a laminated build-up. The same drawings-based route is described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-dining-tables-detail.webp"),
+        alt: "Close-up of a Nero Marquina dining table edge, polished black marble with white veining and a mitered corner",
+      },
+      { type: "h2", text: "Finish, shape and vein movement" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read on a dining table. A polished face deepens the color and sharpens the veining. A honed surface softens the reflection. The shape and edge should be confirmed on the drawing, then reviewed on the actual production piece so the veining across the top reads as intended. The base is a separate decision from the stone top, so the drawing should show how the top will be supported before fabrication starts.",
+      },
+      {
+        type: "p",
+        html: 'A dining table can sit with other finished pieces from the same selection, such as a kitchen island or a reception desk, when a project wants the black-and-white movement to continue through adjoining rooms. Related worktops are covered in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>.',
+      },
+      { type: "h2", text: "Coordinating a dining table from one factory" },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos and agree the finish, thickness and edges, so the dining top and any matching stone pieces read as one selection. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current slab selection or to send drawings for dining tables, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Dining Tables | Tops, Edges and Fabrication",
+    seoDescription:
+      "How Nero Marquina dining tables are specified: top size, edges, thickness, finish and factory fabrication from the Shuitou factory in Fujian.",
+  },
+  {
     slug: "nero-marquina-vanity-tops",
     title: "Nero Marquina Vanity Tops: Sink Cutouts, Edges and Factory Fabrication",
     excerpt:
