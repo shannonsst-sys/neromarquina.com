@@ -35,6 +35,67 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-reception-desks",
+    title: "Nero Marquina Reception Desks: Tops, Front Panels and Factory Fabrication",
+    excerpt:
+      "How Nero Marquina reception desks are specified: desk size, front panels, edges, thickness, finish and factory fabrication from the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-13",
+    image: img("blog/nero-marquina-reception-desks-hero.webp"),
+    imageAlt:
+      "Nero Marquina reception desk in a luxury lobby, polished black marble counter with white veining and a matching stone front panel",
+    ogImage: img("blog/nero-marquina-reception-desks-og.jpg"),
+    paragraphs: [
+      "Nero Marquina reception desks use this deep black marble with white veining for reception counters and front panels made to drawings at the Shuitou factory.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina reception desks are reception counters fabricated from this deep black natural marble with white veining. Each desk is planned from selected slabs, so the color, finish and vein movement across the top and front can be reviewed before the order is packed. From the factory in Shuitou, Nan'an, Fujian, reception desks are made to drawings, which lets architects, designers, contractors and project buyers confirm the desk size, front panel layout, edge profile and thickness before production.",
+      },
+      { type: "h2", text: "Why projects specify a Nero Marquina reception desk" },
+      {
+        type: "p",
+        html: "A reception desk is often the first piece a visitor sees in a hotel lobby, office entrance, showroom or private club. The contrast between the black field and the white veins gives the counter a clear focal point, whether the veining is fine and quiet or bold and graphic. Because marble is a natural stone, the exact movement varies from slab to slab, so the layout of the top and the front panels should be planned from the actual slabs rather than from a small sample alone.",
+      },
+      {
+        type: "p",
+        html: 'Reception desks are listed among the fabricated pieces on the <a href="/products/nero-marquina-countertops/">Nero Marquina countertops and islands</a> page, alongside kitchen islands, vanity tops and dining tables. When a project only needs material for later cutting by a local fabricator, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A finished reception desk is the usual choice when the tops, front panels and edges have to be cut and finished to a drawing before they ship.',
+      },
+      { type: "h2", text: "Desk size, front panels, edges and thickness" },
+      {
+        type: "p",
+        html: 'The factory fabricates finished stonework to drawings, including edge profiles and custom dimensions. Shop drawings, CAD or PDF layouts can be used to set the length and depth of the counter top, the height and division of the front panels, and the edge detail. Edge options include eased, bevel, bullnose, mitered or custom profiles, and a mitered edge or laminated build-up can be used when the front of the desk should look thicker or when the top and front panels should meet at a clean stone corner. Finished pieces are offered in 20mm and 30mm thickness or with a laminated build-up. The same drawings-based route is described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      {
+        type: "p",
+        html: "Processing includes cutting, polishing, drilling and dry layout. Dry layout lets the pieces of a reception desk be set out and checked together before they leave the factory, so the position of joints and the run of the veining across adjoining panels can be reviewed on the actual stone. Custom cutouts, where a drawing calls for them, can be prepared with the same lot of stone.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-reception-desks-detail.webp"),
+        alt: "Close-up of a Nero Marquina reception desk corner, polished black marble with white veining and a mitered edge",
+      },
+      { type: "h2", text: "Finish, vein movement and matching lobby stone" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read on a reception desk. A polished face deepens the color and sharpens the veining, which suits formal lobbies and entrances. A honed surface softens the reflection. The finish should be confirmed on the drawing, then reviewed on the actual production pieces so the veining across the top and front reads as intended. The support structure under the stone is a separate decision from the marble itself, so the drawing should show how the top and panels will be carried before fabrication starts.",
+      },
+      {
+        type: "p",
+        html: 'A reception desk can also sit with other stone from the same selection when a lobby needs the black-and-white movement to continue across more than one surface. Reception walls and feature walls are discussed in the note on <a href="/blog/nero-marquina-wall-cladding/">Nero Marquina wall cladding</a>, floors in the note on <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>, and related worktops in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>. These pieces are part of the wider range of <a href="/products/category/finished-stonework/">finished stonework</a> made by the factory.',
+      },
+      { type: "h2", text: "Coordinating a reception desk from one factory" },
+      {
+        type: "p",
+        html: 'Before production, the factory aligns on material selection, finish, thickness, edge detail and packing, and buyers can send CAD, PDF or shop drawings for a project-by-project fabrication quote. Before shipment, buyers can review photos and agree the finish, thickness and edges, so the desk top, front panels and any matching wall or floor pieces read as one selection. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current slab selection or to send drawings for a reception desk, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Reception Desks | Tops, Edges and Fabrication",
+    seoDescription:
+      "How Nero Marquina reception desks are specified: desk size, front panels, edges, thickness, finish and factory fabrication from the Shuitou factory.",
+  },
+  {
     slug: "nero-marquina-dining-tables",
     title: "Nero Marquina Dining Tables: Tops, Edges and Factory Fabrication",
     excerpt:
