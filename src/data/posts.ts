@@ -35,6 +35,67 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-coffee-tables",
+    title: "Nero Marquina Coffee Tables: Tops, Edges and Factory Fabrication",
+    excerpt:
+      "How Nero Marquina coffee tables are specified: top size and shape, edges, thickness, finish and factory fabrication from the Shuitou factory.",
+    category: "Buying Guide",
+    date: "2026-12-14",
+    image: img("blog/nero-marquina-coffee-tables-hero.webp"),
+    imageAlt:
+      "Nero Marquina coffee table in a luxury living room, polished black marble top with white veining",
+    ogImage: img("blog/nero-marquina-coffee-tables-og.jpg"),
+    paragraphs: [
+      "Nero Marquina coffee tables use this deep black marble with white veining for coffee table tops made to drawings at the Shuitou factory.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina coffee tables are coffee table tops fabricated from this deep black natural marble with white veining. Each top is planned from a selected slab, so the color, finish and vein movement across the surface can be reviewed before the order is packed. From the factory in Shuitou, Nan'an, Fujian, table surfaces are made to drawings, which lets designers, furniture makers, contractors and project buyers confirm the top size, shape, edge profile and thickness before production.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina coffee tables" },
+      {
+        type: "p",
+        html: "A coffee table is often the centrepiece of a living room, lounge, hotel suite or private villa. The contrast between the black field and the white veins gives the top a clear focal point, whether the veining is fine and quiet or bold and graphic. Because marble is a natural stone, the exact movement varies from slab to slab, so the layout of the top should be planned from the actual slab rather than from a small sample alone.",
+      },
+      {
+        type: "p",
+        html: 'Table surfaces are part of the fabricated range on the <a href="/products/nero-marquina-countertops/">Nero Marquina countertops and islands</a> page, alongside kitchen islands, vanity tops, reception desks and dining tables. When a project only needs material for later cutting by a local fabricator, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point. A finished coffee table top is the usual choice when the stone has to be cut and finished to a drawing before it ships.',
+      },
+      { type: "h2", text: "Top size, shape, edges and thickness" },
+      {
+        type: "p",
+        html: 'The factory fabricates finished stonework to drawings, including edge profiles and custom dimensions. Shop drawings, CAD or PDF layouts can be used to set the length, width or diameter of the top and the edge detail, whether the top is rectangular, square, round or oval. Edge options include eased, bevel, bullnose, mitered or custom profiles, and a mitered edge or laminated build-up can be used when the edge of the coffee table top should look thicker. Finished pieces are offered in 20mm and 30mm thickness or with a laminated build-up. The same drawings-based route is described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      {
+        type: "p",
+        html: "Processing includes cutting, polishing, drilling and dry layout. Where a set of coffee or side tables is ordered together, dry layout lets the tops be checked side by side before they leave the factory, so the veining across the set can be reviewed on the actual stone.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-coffee-tables-detail.webp"),
+        alt: "Close-up of a Nero Marquina coffee table edge, polished black marble with white veining and a mitered profile",
+      },
+      { type: "h2", text: "Finish, vein movement and matching pieces" },
+      {
+        type: "p",
+        html: "Finish changes how the black field and the white veins read on a coffee table. A polished face deepens the color and sharpens the veining, which suits formal living rooms and lobbies. A honed surface softens the reflection. The shape, finish and edge should be confirmed on the drawing, then reviewed on the actual production piece so the veining across the top reads as intended. The base is a separate decision from the stone top, so the drawing should show how the top will be supported before fabrication starts.",
+      },
+      {
+        type: "p",
+        html: 'A coffee table can sit with other finished pieces from the same selection, such as dining tables or reception desks, when a project wants the black-and-white movement to continue through adjoining rooms. Related tops are covered in the notes on <a href="/blog/nero-marquina-dining-tables/">Nero Marquina dining tables</a> and <a href="/blog/nero-marquina-reception-desks/">Nero Marquina reception desks</a>, and these pieces are part of the wider range of <a href="/products/category/finished-stonework/">finished stonework</a> made by the factory.',
+      },
+      { type: "h2", text: "Coordinating coffee tables from one factory" },
+      {
+        type: "p",
+        html: 'Before production, the factory can quote project by project from CAD, PDF or shop drawings. Before shipment, buyers can review photos and agree the finish, thickness and edges, so the coffee table tops and any matching stone pieces read as one selection. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, or see <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> for the signature stone. To review current slab selection or to send drawings for coffee tables, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Coffee Tables | Tops, Edges and Fabrication",
+    seoDescription:
+      "How Nero Marquina coffee tables are specified: top size, shape, edges, thickness, finish and factory fabrication from the Shuitou factory in Fujian.",
+  },
+  {
     slug: "nero-marquina-reception-desks",
     title: "Nero Marquina Reception Desks: Tops, Front Panels and Factory Fabrication",
     excerpt:
