@@ -35,6 +35,67 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-bookmatched-marble",
+    title: "Nero Marquina Bookmatched Marble: Mirrored Vein Layouts for Feature Walls",
+    excerpt:
+      "How Nero Marquina bookmatched marble is planned: mirrored slab pairs, panel layout, finish, dry layout and factory selection for feature walls.",
+    category: "Buying Guide",
+    date: "2026-12-15",
+    image: img("blog/nero-marquina-bookmatched-marble-hero.webp"),
+    imageAlt:
+      "Bookmatched Nero Marquina marble feature wall in a luxury lobby, polished black marble with mirrored white veining",
+    ogImage: img("blog/nero-marquina-bookmatched-marble-og.jpg"),
+    paragraphs: [
+      "Nero Marquina bookmatched marble places adjoining black marble slabs so the white veining mirrors across the joint, creating a symmetrical feature surface.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina bookmatched marble is this deep black natural marble with white veining, arranged so that neighbouring pieces mirror each other across a shared joint. On the signature marble page, bookmatched selection is listed as available on request. From the factory in Shuitou, Nan'an, Fujian, bookmatched faces can be planned for designers, contractors and project buyers who want the veining on a wall, lobby or feature plane to read as one composed surface rather than a repeated pattern.",
+      },
+      { type: "h2", text: "What bookmatching means for Nero Marquina" },
+      {
+        type: "p",
+        html: "In a bookmatched layout, two pieces cut from adjoining positions in the stone are opened like the pages of a book, so the white veins on one side continue and reflect on the other. Because the veins of Nero Marquina stand out sharply against the black field, a mirrored pair can give a wall a strong central axis. The exact result depends on the natural movement of the stone, so a bookmatched pair should be planned from the actual slabs rather than from a small sample alone.",
+      },
+      {
+        type: "p",
+        html: 'Bookmatched faces are most often discussed for walls. The note on <a href="/blog/nero-marquina-wall-cladding/">Nero Marquina wall cladding</a> describes cladding as modular tiles, larger cut-to-size panels or bookmatched slab faces, and the <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a> note mentions bookmatched wall panels when a feature plane needs a mirrored vein layout. Other stones in the range, such as <a href="/products/grand-antique-marble/">Grand Antique marble</a>, also offer bookmatch discussion.',
+      },
+      { type: "h2", text: "Slab selection, panel size and layout" },
+      {
+        type: "p",
+        html: 'A bookmatched layout starts with the slabs. A <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program supports bundle selection, and slab thickness is offered in 18mm, 20mm and 30mm. For a wall, the pieces can then be cut to size as panels that fit the elevation. Shop drawings, CAD or PDF layouts can show the overall wall size, the position of the centre joint, openings and edges, so the mirror line sits where the design intends.',
+      },
+      {
+        type: "p",
+        html: "Processing includes cutting, polishing and dry layout. Dry layout is useful for bookmatched work because the paired pieces can be placed side by side before packing, letting the buyer review how the veins meet across the joint and how the colour reads from one piece to the next. Where a long wall uses more than one pair, the sequence of the pieces should be confirmed on the drawing and in the dry layout.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-bookmatched-marble-detail.webp"),
+        alt: "Two bookmatched Nero Marquina marble panels in dry layout, polished black marble with white veining mirrored across the central joint",
+      },
+      { type: "h2", text: "Finish and how the mirrored veins read" },
+      {
+        type: "p",
+        html: 'Finish changes how a bookmatched Nero Marquina surface reads. A polished face deepens the black and sharpens the white veining, which suits formal lobbies and feature walls. A honed surface softens the reflection, and leathered or brushed finishes can be discussed when a quieter touch is required. The finish should be the same across all pieces in a matched set, and it can be agreed together with the slab selection. The available finishes are listed on the <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> page.',
+      },
+      { type: "h2", text: "Reviewing bookmatched pieces before shipment" },
+      {
+        type: "p",
+        html: 'The slab program includes photos and video before loading, and packing uses strong seaworthy wooden bundles for slabs, while cut-to-size tiles use crates with protective separation. For bookmatched work, review photos of the dry layout so the mirrored joint and the piece sequence are clear before the order ships. The drawings-based route for custom pieces is described in the note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>, and selection basics are covered in <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a>.',
+      },
+      {
+        type: "p",
+        html: 'To review current slab selection for a bookmatched feature wall, or to send an elevation drawing, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Bookmatched Marble | Mirrored Feature Walls",
+    seoDescription:
+      "How Nero Marquina bookmatched marble is planned: mirrored slab pairs, panel layout, finish, dry layout and factory selection for feature walls.",
+  },
+  {
     slug: "nero-marquina-coffee-tables",
     title: "Nero Marquina Coffee Tables: Tops, Edges and Factory Fabrication",
     excerpt:
