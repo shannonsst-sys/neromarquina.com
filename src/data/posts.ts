@@ -35,6 +35,75 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-marble-finishes",
+    title: "Nero Marquina Marble Finishes: Polished, Honed, Leathered and Brushed",
+    excerpt:
+      "How Nero Marquina marble finishes compare: polished, honed, leathered and brushed surfaces, plus tumbled tiles, and how to choose a finish by format and application.",
+    category: "Buying Guide",
+    date: "2026-12-16",
+    image: img("blog/nero-marquina-marble-finishes-hero.webp"),
+    imageAlt:
+      "Polished Nero Marquina marble feature wall with crisp white veining beside a honed black marble console in a bright living room, showing Nero Marquina marble finishes",
+    ogImage: img("blog/nero-marquina-marble-finishes-og.jpg"),
+    paragraphs: [
+      "Nero Marquina marble finishes change how the deep black field and white veining read: polished deepens the contrast, while honed, leathered and brushed surfaces soften the reflection.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble finishes decide how this deep black natural marble with white veining looks and feels once it is installed. The same slab can read differently depending on how its face is finished, so the finish is usually agreed together with the material selection, the format and the thickness. From the factory in Shuitou, Nan'an, Fujian, designers, contractors and project buyers can confirm the finish for slabs, tiles and fabricated pieces before production and packing.",
+      },
+      { type: "h2", text: "Why the finish matters for Nero Marquina marble" },
+      {
+        type: "p",
+        html: 'The character of <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> is contrast: a dark field crossed by white veins that may be fine and quiet or bold and graphic. A finish changes how that contrast is seen under interior light. A reflective face makes the black appear deeper and the veins sharper, while a softer face reduces glare and gives the surface a calmer look. Because marble is a natural stone, the exact movement varies from slab to slab, so the finish should be reviewed on the actual material rather than on a small sample alone.',
+      },
+      {
+        type: "p",
+        html: 'The signature marble page lists polished, honed, leathered and brushed finishes, with bookmatched selection available on request. Tiles can also be supplied tumbled or with a chamfered edge. The available finishes also depend on the format, which is why the finish is best confirmed alongside the choice between <a href="/products/nero-marquina-slabs/">slabs</a>, <a href="/products/nero-marquina-tiles/">tiles</a> and finished pieces.',
+      },
+      { type: "h2", text: "Polished and honed Nero Marquina marble" },
+      {
+        type: "p",
+        html: "A polished finish is the classic look for Nero Marquina marble. It deepens the black and sharpens the white veining, and it is common in luxury interiors, formal lobbies, feature walls and statement pieces such as islands and reception desks. Polished and honed are the finishes listed for the slab program, so they are the usual starting point for distributors, fabricators and project contractors.",
+      },
+      {
+        type: "p",
+        html: 'A honed finish softens the reflection. It can feel more at ease in bathrooms and residential floors, and it is frequently specified for walls that should not glare. Honed material keeps the same black-and-white contrast, but with a quieter, more even surface. The choice between honed and polished floors is discussed in the note on <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-finishes-detail.webp"),
+        alt: "Three Nero Marquina marble finish samples side by side: polished glossy, honed matte and leathered textured black marble with white veining",
+      },
+      { type: "h2", text: "Leathered, brushed and tumbled surfaces" },
+      {
+        type: "p",
+        html: 'Leathered or brushed finishes can be discussed when a quieter touch is required, for example on a feature wall, a staircase or a matched set of panels. They are listed on the signature marble page, so buyers who want a softer surface than polished can raise them when the material is selected. The note on <a href="/blog/nero-marquina-wall-cladding/">Nero Marquina wall cladding</a> describes how finish and light work together on a wall plane.',
+      },
+      {
+        type: "p",
+        html: 'For <a href="/products/nero-marquina-tiles/">cut-to-size tiles</a>, the listed finishes are polished, honed and tumbled, with a chamfered edge available as a detail. Tumbled faces and chamfered edges suit projects that want a quieter, more tactile joint line. Standard tile sizes include 300x300, 600x600 and 600x1200mm, with custom sizes available, and usual tile thicknesses are 10mm, 12mm, 15mm and 18mm.',
+      },
+      { type: "h2", text: "Matching the finish to the format and application" },
+      {
+        type: "p",
+        html: 'Slabs are offered in 18mm, 20mm and 30mm and can be resined and backed as required, while the material as a whole is also supplied at 16mm or a custom thickness. Fabricated pieces such as <a href="/products/nero-marquina-countertops/">countertops and islands</a> are made to drawings in 20mm or 30mm or with a laminated build-up. Whatever the format, the finish should be written into the specification together with the thickness and edge detail, so the quote and the production pieces match.',
+      },
+      {
+        type: "p",
+        html: 'Where several pieces belong to one room or one matched set, the finish should be the same across them so the surfaces read as one selection. For bookmatched work, for example, the finish is kept consistent across all pieces in the set, as described in the note on <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a>. Before shipment, buyers can review photos of the selected material to agree the finish and the visual blend of the batch. For a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, and for selection basics see <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a>.',
+      },
+      {
+        type: "p",
+        html: 'To review current material in a specific finish, or to send a finish and format brief for a project, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Finishes | Polished, Honed and More",
+    seoDescription:
+      "Compare Nero Marquina marble finishes: polished, honed, leathered and brushed surfaces, plus tumbled tiles, and how to match a finish to format and use.",
+  },
+  {
     slug: "nero-marquina-bookmatched-marble",
     title: "Nero Marquina Bookmatched Marble: Mirrored Vein Layouts for Feature Walls",
     excerpt:
