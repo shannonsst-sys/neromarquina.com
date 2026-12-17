@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-shower-walls",
+    title: "Nero Marquina Shower Walls: Panels, Tiles, Finish and Layout",
+    excerpt:
+      "How Nero Marquina shower walls are specified: large wall panels or cut-to-size tiles, polished or honed finish, joint and vein layout, and factory coordination from Shuitou.",
+    category: "Buying Guide",
+    date: "2026-12-17",
+    image: img("blog/nero-marquina-shower-walls-hero.webp"),
+    imageAlt:
+      "Nero Marquina shower walls in polished black marble with white veining inside a glass shower enclosure with brass fittings",
+    ogImage: img("blog/nero-marquina-shower-walls-og.jpg"),
+    paragraphs: [
+      "Nero Marquina shower walls use this deep black marble with white veining as large wall panels or cut-to-size tiles, planned from one factory selection so the enclosure reads as one lot.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina shower walls line the inside of a shower enclosure with this deep black natural marble with white veining. The stone can be supplied as large wall panels cut from slabs or as cut-to-size tiles, depending on the size of the shower and the number of joints the design allows. From the factory in Shuitou, Nan'an, Fujian, panels and tiles are made to drawings, so designers, contractors and project buyers can confirm sizes, finish and layout before production and packing.",
+      },
+      { type: "h2", text: "Why projects specify Nero Marquina shower walls" },
+      {
+        type: "p",
+        html: 'The character of <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> is contrast: a dark field crossed by white veins that may be fine and quiet or bold and graphic. Inside a shower, that contrast surrounds the user on two or three sides, so the walls become a strong part of the bathroom rather than a background. Because marble is a natural stone, the exact movement varies from slab to slab, so the layout of the shower walls should be planned from the actual slab or batch rather than from a small sample alone.',
+      },
+      {
+        type: "p",
+        html: 'A shower is usually part of a wider bathroom scheme. Basins, vanity tops, bathroom walls and floors are covered in the note on a <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a>, while this note focuses on the shower enclosure itself. When the shower walls have to match a vanity top, a basin or the bathroom floor, ordering them from one factory selection makes it easier to review how the pieces read together.',
+      },
+      { type: "h2", text: "Wall panels or tiles for a shower" },
+      {
+        type: "p",
+        html: 'Large wall panels, including faces cut from slabs, are often specified when a more continuous plane with fewer joints is preferred. Slab thicknesses commonly used for wall work include 18mm, 20mm and 30mm, and the material is also supplied at 16mm or a custom thickness when the project calls for it. When a project only needs material for later cutting by a local fabricator, a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program may be the better starting point.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> are a common format for bathroom walls when the layout is modular. Standard sizes include 300x300, 600x600 and 600x1200mm, with custom sizes available, and usual tile thicknesses are 10mm, 12mm, 15mm and 18mm. Tile edges can be straight, bevel, eased or custom, and a chamfered edge can be supplied as a detail. Larger formats such as 600x1200mm reduce the number of joints on a shower wall compared with smaller tiles.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-shower-walls-detail.webp"),
+        alt: "Close-up of a polished Nero Marquina shower wall panel, deep black marble with fine white veining, beside a brass shower fitting",
+      },
+      { type: "h2", text: "Finish, joints and vein layout" },
+      {
+        type: "p",
+        html: 'Finish changes how the black field and the white veins read under bathroom light. A polished face deepens the color and sharpens the veining, which is often chosen for formal wall planes. A honed surface softens the reflection and is frequently specified for quieter residential work and for walls that should not glare. Polished, honed, leathered and brushed finishes are listed for the material, and how each one reads is compared in the note on <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "p",
+        html: 'Shop drawings, CAD or PDF layouts can be used to plan panel sizes, joint positions and any openings or niches before production. Where the design calls for it, bookmatching can be requested so adjacent panels mirror the veining across a joint, as described in the note on <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a>. Inside corners, the return walls and the line where the shower wall meets the bathroom are best marked on the drawing, so the vein movement across each joint can be reviewed before the pieces are cut.',
+      },
+      { type: "h2", text: "Coordinating shower walls with the bathroom" },
+      {
+        type: "p",
+        html: 'Shower walls can be specified together with a <a href="/products/nero-marquina-countertops/">vanity top</a>, a <a href="/products/nero-marquina-basin/">fabricated basin</a> and the bathroom floor from the same selection, so the black field and the white veins read as one lot. Related pieces in the <a href="/products/category/finished-stonework/">finished stonework</a> category can be planned together when a room mixes wall panels, tiles and basins. General wall formats and panel planning are covered in the note on <a href="/blog/nero-marquina-wall-cladding/">Nero Marquina wall cladding</a>.',
+      },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos of the selected material and agree the finish, sizes, edges and the visual blend of the batch, so the shower walls read as one selection. Tiles are packed in crates with protective separation. For modular formats, see the note on <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>, and for a broader introduction to the material, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>. To review current wall panel or tile selection, or to send drawings for shower walls, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Shower Walls | Panels, Tiles and Finish",
+    seoDescription:
+      "How Nero Marquina shower walls are specified: large panels or cut-to-size tiles, polished or honed finish, joint and vein layout, and factory coordination.",
+  },
+  {
     slug: "nero-marquina-marble-finishes",
     title: "Nero Marquina Marble Finishes: Polished, Honed, Leathered and Brushed",
     excerpt:
