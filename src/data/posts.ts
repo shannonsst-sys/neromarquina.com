@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-backsplash",
+    title: "Nero Marquina Backsplash: Slab Panels, Tiles, Finish and Layout",
+    excerpt:
+      "How Nero Marquina backsplashes are specified: full-height slab panels or cut-to-size tiles, polished or honed finish, countertop vein matching, and factory supply from Shuitou.",
+    category: "Buying Guide",
+    date: "2026-12-19",
+    image: img("blog/nero-marquina-backsplash-hero.webp"),
+    imageAlt:
+      "Full-height Nero Marquina black marble slab backsplash with white veining behind a matching black marble kitchen countertop and brushed brass faucet",
+    ogImage: img("blog/nero-marquina-backsplash-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina backsplash brings deep black natural marble with white veining onto the vertical wall behind a kitchen counter or vanity, supplied as full-height slab panels or cut-to-size tiles from one factory selection.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina backsplash turns the wall behind a kitchen counter, bar or vanity into a defined architectural surface in deep black marble with white veining. Depending on the wall length, cabinetry layout and joint preference, the stone can be supplied as full-height slab panels cut to drawings or as modular cut-to-size tiles. From the factory in Shuitou, Nan'an, Fujian, panels and tiles are cut and finished to project drawings so designers, contractors and project buyers can review the selection before packing.",
+      },
+      { type: "h2", text: "Why projects specify a Nero Marquina backsplash" },
+      {
+        type: "p",
+        html: 'The visual strength of <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> lies in its dark black field crossed by white veins that range from fine and restrained to bold and graphic. On a vertical backsplash under cabinet lighting or daylight, that contrast sits directly at eye level, anchoring dark wood, painted or metal cabinetry. Because natural marble varies from slab to slab, planning the backsplash from photos of the actual slab or batch is far more reliable than choosing from a small hand sample.',
+      },
+      {
+        type: "p",
+        html: 'In kitchen projects, the backsplash works together with islands, worktops and floors, which are covered in the broader guide to a <a href="/blog/nero-marquina-kitchen/">Nero Marquina kitchen</a>. This note focuses on specifying the backsplash itself—format, thickness, finish, cutouts and vein continuity—whether it runs behind a kitchen counter or a bathroom vanity.',
+      },
+      { type: "h2", text: "Full-height slab panels or backsplash tiles" },
+      {
+        type: "p",
+        html: 'Full-height slab panels are often preferred when a design calls for an uninterrupted vertical plane with minimal joints. Slab thicknesses commonly supplied for vertical wall and backsplash work include 18mm and 20mm, with 16mm, 30mm or custom thicknesses also available when a project requires them. When local fabricators handle templating and cutting on site, sourcing bundles through a <a href="/products/nero-marquina-slabs/">Nero Marquina slab</a> program gives them matched material to work from.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> suit modular backsplash layouts or smaller wall runs where handled piece sizes are preferred. Standard tile sizes include 300x300, 600x600 and 600x1200mm, with custom sizes available, in usual thicknesses of 10mm, 12mm, 15mm and 18mm. Edges can be straight, bevel, eased or custom, with a chamfered edge available as a detail. Larger formats such as 600x1200mm keep joint lines quieter than smaller modules.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-backsplash-detail.webp"),
+        alt: "Close-up of a honed Nero Marquina black marble backsplash meeting a matching black marble countertop at a crisp 90-degree joint beside a brushed brass faucet",
+      },
+      { type: "h2", text: "Finish, cutouts and vein layout" },
+      {
+        type: "p",
+        html: 'Under-cabinet lighting makes finish choice especially noticeable on a backsplash. A polished finish deepens the black ground and sharpens the white veining, reflecting light cleanly across the wall. A honed finish lowers surface glare for a quieter, matte architectural look. Polished, honed, leathered and brushed finishes are available, and their visual differences are compared in the guide to <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "p",
+        html: 'Shop drawings, CAD or PDF elevations should mark panel lengths, seam locations, outlet and switch cutouts, wall-mounted fixture openings and clearances around hoods or shelving before cutting begins. On wide runs that require two or more panels, bookmatching can be requested so veining mirrors cleanly across the vertical joint, as detailed in the note on <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a>. Keeping the seam aligned with architectural features such as a range centerline or cabinet joint helps the wall read intentionally.',
+      },
+      { type: "h2", text: "Matching the backsplash with countertops from one lot" },
+      {
+        type: "p",
+        html: 'When a Nero Marquina backsplash rises directly from <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>, ordering both surfaces from the same factory selection keeps the black tone, vein density and finish consistent across the 90-degree joint. Details on countertop edge profiles and thickness are covered in the note on <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a>, and coordinated pieces can also be planned within the <a href="/products/category/finished-stonework/">finished stonework</a> category.',
+      },
+      {
+        type: "p",
+        html: 'Before shipment, buyers can review photos of the selected slabs or cut pieces to confirm finish, dimensions, edge work and overall vein balance. Cut tiles and fabricated panels are packed in export-ready crates with protective separation. For modular wall options, see <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>, or start with <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a> for a material overview. To review current slab selection or send elevation drawings for a backsplash, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Backsplash | Slab Panels, Tiles and Finish",
+    seoDescription:
+      "How Nero Marquina backsplashes are specified: full-height slab panels or tiles, polished or honed finish, countertop vein matching, and factory supply.",
+  },
+  {
     slug: "nero-marquina-shower-walls",
     title: "Nero Marquina Shower Walls: Panels, Tiles, Finish and Layout",
     excerpt:
