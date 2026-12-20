@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-kitchen-island",
+    title: "Nero Marquina Kitchen Island: Waterfall Slabs, Edges and Factory Fabrication",
+    excerpt:
+      "How a Nero Marquina kitchen island is specified: waterfall mitered drops, 18mm–30mm slab selection, polished or honed finish, vein continuity and factory supply from Shuitou.",
+    category: "Buying Guide",
+    date: "2026-12-20",
+    image: img("blog/nero-marquina-kitchen-island-hero.webp"),
+    imageAlt:
+      "Modern dark oak kitchen featuring a waterfall Nero Marquina black marble kitchen island with white veining flowing across the top and vertical side panels",
+    ogImage: img("blog/nero-marquina-kitchen-island-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina kitchen island anchors an open kitchen with deep black natural marble and crisp white veining, supplied as matched slab sets or custom-fabricated waterfall panels from one factory selection.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina kitchen island acts as the visual centerpiece of an open-plan kitchen, bringing deep black natural marble and crisp white veining into the middle of the room. Whether a project calls for a clean flat worktop, a thick mitered apron or full waterfall end panels that drop to the floor, planning the island from matched slabs keeps the veining and black tone consistent across every visible face. From the factory in Shuitou, Nan'an, Fujian, slabs and custom-fabricated island components are prepared to drawings for fabricators, designers, contractors and luxury residential or hospitality projects.",
+      },
+      { type: "h2", text: "Why a Nero Marquina kitchen island anchors modern kitchens" },
+      {
+        type: "p",
+        html: 'The appeal of <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> on a kitchen island comes from its high-contrast black ground crossed by white calcite veining that ranges from quiet, fine lines to bold architectural movement. Paired with dark oak, walnut, matte lacquered cabinetry or brushed metal hardware, the stone gives an island monolithic weight without relying on synthetic patterns. For how the island fits with perimeter worktops, backsplashes and floors, see the broader guide to a <a href="/blog/nero-marquina-kitchen/">Nero Marquina kitchen</a>.',
+      },
+      {
+        type: "p",
+        html: "Because natural marble varies from block to block and slab to slab, selecting an island surface from full-slab photographs of the actual lot is far more reliable than signing off from a small hand sample. Reviewing the full slab layout lets designers position the strongest veining on the primary worktop and waterfall faces before cutting begins.",
+      },
+      { type: "h2", text: "Waterfall drops, mitered aprons and slab thickness" },
+      {
+        type: "p",
+        html: 'Standard slab thicknesses supplied for kitchen islands include 18mm, 20mm and 30mm, with 16mm or custom thicknesses available when a design requires them. For a dramatic waterfall island or a deep built-up edge profile, panels are typically cut from 18mm or 20mm slabs and joined at crisp 45-degree mitered corners so the stone appears thick and monolithic while keeping piece weight manageable for handling and installation. Wholesalers and local stone shops fabricating on site can source matched bundles through the <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> program, while project buyers can order fabricated tops through <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>.',
+      },
+      {
+        type: "p",
+        html: "Where the island uses a single slab top without waterfall legs, edge profiles can be finished as straight, eased, bevel, chamfered or custom details to match surrounding cabinetry. On mitered waterfall islands, keeping the top slab and vertical drop panels from the same slab—cut in sequence—allows the white veins to turn the 90-degree corner cleanly.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-kitchen-island-detail.webp"),
+        alt: "Close-up of a honed Nero Marquina black marble kitchen island mitered corner edge with continuous white veining across the 90-degree joint",
+      },
+      { type: "h2", text: "Vein continuity, cutouts and finish options" },
+      {
+        type: "p",
+        html: 'Finish choice shapes both the light reflection and daily feel of a kitchen island. A polished finish deepens the black background and brings out crisp contrast in the white veining, while a honed finish reduces glare for a softer, architectural matte surface. Polished, honed, leathered and brushed finishes are available and compared in detail in the guide to <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "p",
+        html: 'On oversized islands that require a seam, or when two slabs meet along a long entertainment counter, bookmatching can be requested so the veining mirrors cleanly across the joint, as explained in the guide to <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a>. Before fabrication starts, CAD or PDF shop drawings should confirm overall length and depth, seating overhangs, undermount sink and faucet holes, cooktop or downdraft cutouts, and any pop-up power openings so clearances around structural supports remain clean.',
+      },
+      { type: "h2", text: "Coordinating the island with countertops, backsplashes and export packing" },
+      {
+        type: "p",
+        html: 'When a kitchen pairs a Nero Marquina island with perimeter worktops or a vertical wall surface, ordering the material from the same factory lot keeps background tone, vein density and finish uniform across the room. Related specifications are covered in <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a> and <a href="/blog/nero-marquina-backsplash/">Nero Marquina backsplash</a>, and custom-cut pieces can be coordinated within the <a href="/products/category/finished-stonework/">finished stonework</a> category.',
+      },
+      {
+        type: "p",
+        html: 'Before packing, buyers can review photos of the selected slabs or finished island panels to verify dimensions, edge work, finish and vein balance. Fabricated island pieces and slabs are packed in export-ready crates with protective separation for international shipment. For a general material overview, read <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, or <a href="/contact/">contact the factory</a> to review current slab lots or share island drawings.',
+      },
+    ],
+    seoTitle: "Nero Marquina Kitchen Island | Waterfall Slabs & Fabrication",
+    seoDescription:
+      "How to specify a Nero Marquina kitchen island: waterfall mitered drops, slab thickness, polished or honed finish, vein matching and factory supply from Shuitou.",
+  },
+  {
     slug: "nero-marquina-backsplash",
     title: "Nero Marquina Backsplash: Slab Panels, Tiles, Finish and Layout",
     excerpt:
