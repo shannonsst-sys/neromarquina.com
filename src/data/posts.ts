@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-bar-top",
+    title: "Nero Marquina Bar Top: Hospitality Slabs, Front Panels and Factory Fabrication",
+    excerpt:
+      "How a Nero Marquina bar top is specified for hotel lounges, restaurants and home bars: mitered aprons, 18mm–30mm slabs, honed or polished finishes and Shuitou factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-21",
+    image: img("blog/nero-marquina-bar-top-hero.webp"),
+    imageAlt:
+      "Luxury hotel cocktail lounge featuring a Nero Marquina black marble bar top, recessed warm edge lighting and matching veined black marble front panels",
+    ogImage: img("blog/nero-marquina-bar-top-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina bar top pairs deep black natural marble and crisp white veining across hospitality counters, hotel lounges and private home bars, supplied as matched slabs or custom-fabricated mitered panels from Shuitou.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina bar top gives cocktail lounges, hotel lobbies, fine-dining restaurants and private residential bars a bold architectural centerpiece. Deep black natural marble crossed by crisp white calcite veining reads cleanly under low ambient lighting and pairs naturally with fluted walnut, dark oak, smoked glass and brushed brass. From the factory in Shuitou, Nan'an, Fujian, matched slab lots and custom-fabricated bar tops, aprons and front cladding panels are prepared to project drawings for fabricators, designers, hospitality contractors and stone distributors.",
+      },
+      { type: "h2", text: "Why designers specify Nero Marquina marble for bar counters" },
+      {
+        type: "p",
+        html: 'In hospitality and luxury residential spaces, a bar counter is both a focal surface and a high-touch gathering point. <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> brings dramatic black-and-white contrast without artificial print repetition, allowing every section of a long bar run to feel cohesive yet unmistakably natural. Designers often coordinate the bar with nearby architectural elements such as <a href="/blog/nero-marquina-reception-desks/">Nero Marquina reception desks</a> or a <a href="/blog/nero-marquina-kitchen-island/">Nero Marquina kitchen island</a> so the stone palette carries smoothly across open-plan interiors.',
+      },
+      {
+        type: "p",
+        html: "Because vein density and white calcite movement vary from block to block, reviewing full-slab photographs of the actual production lot before cutting is essential. Selecting sequential slabs from the same block ensures consistent black background depth across the main counter, return wings, back-bar splash and front cladding.",
+      },
+      { type: "h2", text: "Slab thickness, mitered aprons and waterfall front panels" },
+      {
+        type: "p",
+        html: 'Bar tops are commonly fabricated from 18mm, 20mm or 30mm slabs, with 16mm or custom thicknesses available when project drawings require them. To achieve a substantial architectural profile without excessive dead load on bar framing, fabricators frequently use 18mm or 20mm slabs with crisp 45-degree mitered aprons that visually thicken the edge, or extend the stone down into full waterfall end legs and vertical front panels. Local stone shops and importers can source matched bundles through <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a>, while turnkey project buyers can order fabricated bar sections through <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>.',
+      },
+      {
+        type: "p",
+        html: "Where a bar design incorporates recessed LED strip lighting beneath the counter overhang, keeping the top slab and lower front panels cut in sequence from the same lot helps the white veining stay balanced above and below the reveal. Edge profiles—whether eased, straight, mitered, bevel or chamfered—should be confirmed on shop drawings alongside overhang clearances for guest seating.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-bar-top-detail.webp"),
+        alt: "Close-up of a honed Nero Marquina black marble bar top corner showing a crisp 45-degree mitered edge with continuous white calcite veining",
+      },
+      { type: "h2", text: "Finish selection, bookmatching and hospitality cutouts" },
+      {
+        type: "p",
+        html: 'Surface finish shapes how a bar counter handles evening lighting and daily service. A honed finish offers a refined matte sheen that softens overhead glare and makes light surface wear less conspicuous in busy lounges, while a polished finish amplifies the deep black ground and high-contrast white veining. Polished, honed, leathered and brushed options are compared in <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "p",
+        html: 'For long commercial bar fronts or statement back-bar walls behind bottle shelving, <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a> lets adjacent slabs mirror cleanly across vertical seams. Before cutting starts, CAD or PDF drawings should confirm total run length, seam positions, undermount bar sink and speed-rail clearances, ice well or glass-rinser cutouts, draft tower holes and structural support spacing.',
+      },
+      { type: "h2", text: "Dry-lay inspection, back-bar coordination and export packing" },
+      {
+        type: "p",
+        html: 'Multi-piece hospitality bars benefit from factory dry-lay layout photos before packing so buyers can verify vein continuity across seams, mitered corners, edge work and finish consistency. Matching back-bar tops, vertical wall panels and custom trim can be produced together under the <a href="/products/category/finished-stonework/">finished stonework</a> program from one selected lot.',
+      },
+      {
+        type: "p",
+        html: 'Completed bar components and slab bundles are packed in export-ready wooden crates with protective separation for international shipping. For foundational material details, read <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, or <a href="/contact/">contact the factory</a> to review current slab stock or share bar drawings for a quotation.',
+      },
+    ],
+    seoTitle: "Nero Marquina Bar Top | Hospitality Slabs & Fabrication",
+    seoDescription:
+      "How to specify a Nero Marquina bar top for hospitality and luxury bars: mitered aprons, slab thickness, honed or polished finish and Shuitou factory supply.",
+  },
+  {
     slug: "nero-marquina-kitchen-island",
     title: "Nero Marquina Kitchen Island: Waterfall Slabs, Edges and Factory Fabrication",
     excerpt:
