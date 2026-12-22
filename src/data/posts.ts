@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-console-table",
+    title: "Nero Marquina Console Table: Entryway Slabs, Waterfall Legs and Factory Fabrication",
+    excerpt:
+      "How a Nero Marquina console table is specified for hotel foyers, residential entryways and luxury corridors: 18mm–30mm slabs, mitered waterfall legs, finish choices and Shuitou factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-22",
+    image: img("blog/nero-marquina-console-table-hero.webp"),
+    imageAlt:
+      "Luxury hotel foyer featuring a Nero Marquina black marble console table with crisp white calcite veining and mitered waterfall legs against a warm backlit plaster wall",
+    ogImage: img("blog/nero-marquina-console-table-og.jpg"),
+    paragraphs: [
+      "A Nero Marquina console table brings deep black natural marble and crisp white veining to hotel foyers, private entryways and luxury corridors, supplied as matched slabs or custom-fabricated waterfall and pedestal tables from Shuitou.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "A Nero Marquina console table anchors hotel foyers, residential entryways, gallery corridors and executive lounges with an unmistakable architectural silhouette. Deep black natural marble crossed by vivid white calcite veining stands out immediately against plaster walls, warm timber paneling, travertine floors and brushed brass accents. From the factory in Shuitou, Nan'an, Fujian, matched slab lots and custom-fabricated console tops, mitered waterfall legs and stone pedestals are prepared to project drawings for interior designers, furniture brands, hospitality contractors and stone distributors.",
+      },
+      { type: "h2", text: "Why designers specify Nero Marquina marble for console tables" },
+      {
+        type: "p",
+        html: 'Because a console table sits in a narrow circulation zone—along an entrance wall, behind a sofa or opposite an elevator bank—its proportions are slender and its stone surface is viewed at close range. <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> delivers high visual contrast without relying on ornate profiles, letting clean geometry and natural vein movement carry the design. Many hospitality and residential schemes pair an entryway console with <a href="/blog/nero-marquina-coffee-tables/">Nero Marquina coffee tables</a>, <a href="/blog/nero-marquina-dining-tables/">Nero Marquina dining tables</a> or <a href="/blog/nero-marquina-reception-desks/">Nero Marquina reception desks</a> to keep the stone language cohesive across connected rooms.',
+      },
+      {
+        type: "p",
+        html: "Natural veining varies from block to block, ranging from restrained hairline streaks to bold diagonal white movement. Reviewing full-slab photos of the actual production lot before cutting allows buyers to decide whether a console should read as a quiet black architectural block or a dramatic veined centerpiece.",
+      },
+      { type: "h2", text: "Slab thickness, mitered waterfall legs and pedestal construction" },
+      {
+        type: "p",
+        html: 'Console tables are commonly built from 18mm, 20mm or 30mm slabs, with 16mm or custom thicknesses available when drawings require lighter weight or slimmer profiles. For a monolithic architectural look without excessive dead load, fabricators frequently use 18mm or 20mm slabs with precision 45-degree mitered waterfall legs or boxed aprons that visually thicken the top and sides. Stone workshops and furniture makers can source selected bundles through <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a>, while project buyers can order fabricated tops and furniture components alongside <a href="/products/nero-marquina-countertops/">Nero Marquina countertops</a>.',
+      },
+      {
+        type: "p",
+        html: "When a console spans a wide foyer wall or uses an open bridge profile, shop drawings should confirm overall length, depth, leg spacing, underside reinforcement or steel sub-frame clearances, and wall-anchoring details where project safety requires them. Cutting the top panel and vertical legs in sequence from the same slab lets white calcite veins wrap smoothly across the mitered corners.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-console-table-detail.webp"),
+        alt: "Close-up of a honed Nero Marquina black marble console table corner showing a precision 45-degree mitered waterfall edge with continuous white calcite veining",
+      },
+      { type: "h2", text: "Finish selection, edge profiles and vein matching" },
+      {
+        type: "p",
+        html: 'Entryways and corridors often combine directional wall-wash lighting with daylight from nearby doors, so surface finish strongly affects how the marble reads. A honed finish provides a calm matte sheen that softens specular reflections and keeps the white veining crisp under grazing light, while a polished finish deepens the black background for formal lobbies. Polished, honed, leathered and brushed options are outlined in <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "p",
+        html: 'For long double-pedestal consoles or matching console-and-wall compositions, <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a> allows symmetrical vein alignment across adjacent panels. Edge details—straight eased, 45-degree mitered, bevel or bullnose—should be specified clearly on CAD or PDF drawings before cutting begins.',
+      },
+      { type: "h2", text: "Factory dry-lay inspection and export packing" },
+      {
+        type: "p",
+        html: 'Before packing, factory dry-lay inspection photos and video let buyers check miter tightnesses, vein flow across corners, finish uniformity and dimensional tolerances. Custom console tables, matching wall plinths and coordinated architectural pieces can be produced together from one selected lot under the <a href="/products/category/finished-stonework/">finished stonework</a> program.',
+      },
+      {
+        type: "p",
+        html: 'Finished console components and slab bundles are packed in strong seaworthy wooden crates with protective separation for international container or LCL shipment. For material background, see <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, or <a href="/contact/">contact the factory</a> to review current slab photos or send console drawings for a quotation.',
+      },
+    ],
+    seoTitle: "Nero Marquina Console Table | Entryway Slabs & Fabrication",
+    seoDescription:
+      "How to specify a Nero Marquina console table for foyers and hotel corridors: 18mm–30mm slabs, mitered waterfall legs, finish options and Shuitou factory supply.",
+  },
+  {
     slug: "nero-marquina-bar-top",
     title: "Nero Marquina Bar Top: Hospitality Slabs, Front Panels and Factory Fabrication",
     excerpt:
