@@ -35,6 +35,68 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-marble-mosaic",
+    title: "Nero Marquina Marble Mosaic: Chevron, Herringbone, Hexagon Patterns and Factory Supply",
+    excerpt:
+      "How to specify Nero Marquina marble mosaic tiles for luxury bathrooms, backsplashes and hotel floors: chevron, herringbone, hexagon and waterjet patterns, finish choices and Shuitou factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-23",
+    image: img("blog/nero-marquina-marble-mosaic-hero.webp"),
+    imageAlt:
+      "Luxury hotel bathroom feature wall clad in honed Nero Marquina black marble chevron mosaic tiles with crisp white calcite veining above a dark stone vanity",
+    ogImage: img("blog/nero-marquina-marble-mosaic-og.jpg"),
+    paragraphs: [
+      "Nero Marquina marble mosaic tiles bring deep black natural stone and crisp white calcite veining into precision chevron, herringbone, hexagon and waterjet layouts for bathrooms, backsplashes and hospitality floors.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble mosaic transforms deep charcoal-black natural marble into crisp geometric textures for boutique hotel bathrooms, residential shower floors, kitchen backsplashes and architectural feature walls. While large slabs highlight sweeping vein movement, small-format mosaic chips introduce rhythm, shadow lines and dependable slip resistance in wet zones. From the factory in Shuitou, Nan'an, Fujian, mesh-mounted mosaic sheets and custom waterjet patterns are cut from selected Nero Marquina stone lots for designers, stone distributors and project contractors.",
+      },
+      { type: "h2", text: "Why architects choose Nero Marquina marble mosaic" },
+      {
+        type: "p",
+        html: 'Small-format <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> offers a different visual register from field tiles or full-height slabs. Tight grout joints break up large dark planes into tactile architectural surfaces that respond subtly to grazing wall lighting and natural daylight. Compared with standard <a href="/blog/nero-marquina-tiles/">Nero Marquina tiles</a>, mesh-backed mosaic sheets conform smoothly to sloped shower pans, curved niches and compact vanity alcoves without awkward field cuts.',
+      },
+      { type: "h2", text: "Popular Nero Marquina mosaic patterns for commercial and residential projects" },
+      {
+        type: "p",
+        html: "Different chip geometries shift the character of the same black marble. Chevron and herringbone mosaics create strong directional movement on full-height bathroom walls and powder rooms, while hexagon and penny-round sheets provide classic balance on wet floors. For luxury lobbies, hospitality bars and feature backsplashes, precision waterjet cutting pairs Nero Marquina with white marble or brushed metal inlays to form custom borders, basketweave fields and geometric medallions.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-mosaic-detail.webp"),
+        alt: "Three mesh-mounted Nero Marquina black marble mosaic tile sheets showing chevron, hexagon and fine herringbone patterns with natural white calcite veining",
+      },
+      {
+        type: "p",
+        html: 'In practice, designers often pair a mosaic accent with larger matching stone formats in the same room—for example, a chevron mosaic feature wall alongside <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a> vanities, a herringbone panel behind a range in a <a href="/blog/nero-marquina-backsplash/">Nero Marquina backsplash</a>, or a honed hexagon floor inside <a href="/blog/nero-marquina-shower-walls/">Nero Marquina shower walls</a>.',
+      },
+      { type: "h2", text: "Choosing honed, polished or brushed finishes" },
+      {
+        type: "p",
+        html: 'Surface finish directly affects both appearance and function. A honed finish gives Nero Marquina mosaic a soft matte sheen that minimizes water-spot visibility and improves underfoot traction on shower floors and spa decks. A polished finish deepens the black background and sharpens the contrast of white calcite veins, making it ideal for dry feature walls, powder rooms and kitchen backsplashes. For full finish comparisons, see our guide to <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a> and <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>.',
+      },
+      { type: "h2", text: "Mesh backing, thickness and lot consistency" },
+      {
+        type: "p",
+        html: 'Quality mosaic fabrication starts with consistent stone selection. Cutting chips from the same selected block or <a href="/blog/nero-marquina-marble-slab/">Nero Marquina marble slab</a> lot keeps background tone and veining density balanced from sheet to sheet. Standard interior mosaic sheets are typically supplied on durable fiberglass mesh with uniform joint spacing so installers can align interlocking chevron, herringbone or hexagon seams cleanly on site. Coordinating mosaic orders with <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> from the same production batch helps adjacent walls and floors match seamlessly.',
+      },
+      { type: "h2", text: "Factory inspection, coordination and export packing" },
+      {
+        type: "p",
+        html: 'Before export packing, factory quality checks verify chip thickness, mesh adhesion, interlocking sheet fit and color distribution across dry-laid sample panels. When a project requires matching vanity tops, shower curbs, thresholds or custom inlays from the same black marble lot, those pieces can be scheduled together under our <a href="/products/category/finished-stonework/">finished stonework</a> service.',
+      },
+      {
+        type: "p",
+        html: 'Finished mosaic sheets are boxed with protective interleaving and packed into seaworthy wooden crates for container or LCL shipment worldwide. To learn more about the stone itself, read <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>, or <a href="/contact/">contact the factory</a> with your pattern, finish and quantity requirements for current lot photos and a quotation.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Mosaic | Patterns, Finishes & Supply",
+    seoDescription:
+      "Specify Nero Marquina marble mosaic tiles for bathrooms, backsplashes and hotel floors: chevron, herringbone, hexagon, finish options and Shuitou factory supply.",
+  },
+  {
     slug: "nero-marquina-console-table",
     title: "Nero Marquina Console Table: Entryway Slabs, Waterfall Legs and Factory Fabrication",
     excerpt:
