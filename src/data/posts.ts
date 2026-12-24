@@ -35,6 +35,65 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-marble-care",
+    title: "Nero Marquina Marble Care and Maintenance: Sealing, Cleaning and Long-Term Protection",
+    excerpt:
+      "How to care for, seal and maintain Nero Marquina black marble slabs, countertops, vanity tops and tiles: daily pH-neutral cleaning, penetrating sealers, etch prevention and finish-specific upkeep.",
+    category: "Buying Guide",
+    date: "2026-12-24",
+    image: img("blog/nero-marquina-marble-care-hero.webp"),
+    imageAlt:
+      "Luxury boutique hotel bathroom vanity and wall cladding crafted from polished Nero Marquina black marble with crisp white calcite veining under natural daylight",
+    ogImage: img("blog/nero-marquina-marble-care-og.jpg"),
+    paragraphs: [
+      "Proper Nero Marquina marble care—using pH-neutral cleaners, breathable penetrating sealers and finish-appropriate maintenance—preserves deep black color and crisp white calcite veining across countertops, vanities, walls and floors.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble care starts with understanding how natural black calcitic marble responds to moisture, daily traffic and cleaning chemistry. Across boutique hotel bathrooms, residential kitchens, commercial lobbies and custom furniture, this dense charcoal-black stone delivers dramatic white veining and architectural depth—provided it is paired with the right finish and routine upkeep. From our factory in Shuitou, Nan'an, Fujian, we supply slabs, tiles and cut-to-size stonework to global designers and contractors who need clear, practical maintenance standards for long-term performance.",
+      },
+      { type: "h2", text: "Understanding Nero Marquina stone characteristics" },
+      {
+        type: "p",
+        html: 'Because <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> is a natural calcium carbonate stone, its primary care considerations are acid sensitivity and surface abrasion rather than structural weakness. Acidic liquids—including citrus juice, vinegar, wine and bathroom descalers—react chemically with calcite to create dull matte spots known as etching, which are most noticeable on dark glossy surfaces. To understand the stone\'s mineral makeup and visual grading in full, see our guide on <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>.',
+      },
+      { type: "h2", text: "Daily cleaning for countertops, vanities and floors" },
+      {
+        type: "p",
+        html: 'Routine cleaning is straightforward when harsh household chemicals are avoided. Wipe <a href="/blog/nero-marquina-marble-countertops/">Nero Marquina marble countertops</a> and <a href="/blog/nero-marquina-bathroom/">Nero Marquina bathroom</a> vanities with warm water or a pH-neutral stone cleaner using a soft microfiber cloth. Blot spills promptly instead of scrubbing, and dry around faucets, sinks and shower enclosures after heavy use so hard-water mineral deposits do not build up on the dark background. On <a href="/blog/nero-marquina-flooring/">Nero Marquina flooring</a>, regular dry dust-mopping removes abrasive grit before damp mopping with a neutral stone detergent.',
+      },
+      { type: "h2", text: "Polished vs. honed Nero Marquina maintenance" },
+      {
+        type: "p",
+        html: 'Surface finish shapes how a surface ages day to day. A polished finish intensifies the jet-black tone and crisp white veining, making it a favorite for feature walls, fireplace surrounds and reception desks, though specular reflection makes light etch marks and water spots easier to see. A honed finish offers a smooth, low-sheen matte surface that diffuses light and disguises minor wear, which is why many specifiers choose honed stone for high-use <a href="/blog/nero-marquina-kitchen/">Nero Marquina kitchen</a> surfaces and wet bathroom zones. Compare surface options in our guide to <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes</a>.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-care-detail.webp"),
+        alt: "Side-by-side polished and honed Nero Marquina black marble slab samples on a stone workbench showing glossy versus matte surface reflection and natural white calcite veins",
+      },
+      { type: "h2", text: "Sealing schedule and stain protection" },
+      {
+        type: "p",
+        html: 'Applying a quality breathable penetrating sealer helps protect <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> and <a href="/products/nero-marquina-tiles/">Nero Marquina tiles</a> against oil, coffee, soap and cosmetic staining without leaving a plastic topical coating. Keep in mind that a penetrating sealer slows liquid absorption into stone pores, giving users time to wipe spills, but does not make marble immune to acid etching. Test sealer performance periodically with a few drops of clean water: if water darkens the stone quickly instead of beading on the surface, clean the area thoroughly, allow it to dry completely and reapply an appropriate stone impregnator.',
+      },
+      { type: "h2", text: "Commercial traffic, protection and periodic restoration" },
+      {
+        type: "p",
+        html: 'In hospitality and commercial interiors, preventive habits extend the interval between professional maintenance visits. Place walk-off mats at exterior entrances to trap sand and grit, add felt pads beneath metal trays, vessels and furniture legs, and use coasters and trivets on bars and dining tables. Never use scouring powders, bleach, ammonia or acidic tile cleaners on <a href="/products/category/finished-stonework/">finished stonework</a>. When heavily trafficked surfaces eventually develop dull traffic lanes or etch marks, a stone restoration specialist can re-hone or repolish the marble in place to restore uniform sheen.',
+      },
+      { type: "h2", text: "Factory surface preparation and project guidance" },
+      {
+        type: "p",
+        html: 'Care begins with clean fabrication. Before export packing in Shuitou, slabs, tiles and custom fabricated components are inspected for finish uniformity, edge quality and clean resin backing where required, then crated with protective interleaving for safe transit. Whether you are specifying <a href="/blog/nero-marquina-marble-slab/">Nero Marquina marble slabs</a> or cut-to-size hospitality packages, <a href="/contact/">contact the factory</a> to request polished and honed finish samples and project-specific care guidance for your installation.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Care | Sealing, Cleaning & Maintenance",
+    seoDescription:
+      "Nero Marquina marble care guide for slabs, countertops and tiles: pH-neutral cleaning, penetrating sealers, honed vs. polished upkeep and stain prevention.",
+  },
+  {
     slug: "nero-marquina-marble-mosaic",
     title: "Nero Marquina Marble Mosaic: Chevron, Herringbone, Hexagon Patterns and Factory Supply",
     excerpt:
