@@ -35,6 +35,76 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-vs-st-laurent-marble",
+    title: "Nero Marquina vs. St. Laurent Marble: Color, Veining, Finishes and Project Selection",
+    excerpt:
+      "Compare Nero Marquina and St. Laurent marble for slabs, vanities, wall panels and hospitality interiors: base color, white vs. warm gold veining, finishes, thickness options and factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-25",
+    image: img("blog/nero-marquina-vs-st-laurent-marble-hero.webp"),
+    imageAlt:
+      "Side-by-side full-height polished slabs of deep black Nero Marquina marble with crisp white veining and dark black-brown St. Laurent marble with warm gold and white veining in a sunlit stone showroom",
+    ogImage: img("blog/nero-marquina-vs-st-laurent-marble-og.jpg"),
+    paragraphs: [
+      "Choosing between Nero Marquina and St. Laurent marble comes down to palette temperature and architectural contrast: Nero Marquina delivers a deep black base with crisp white veining, while St. Laurent pairs a dark black-brown base with warm gold and white movement.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina vs. St. Laurent marble is one of the most common material decisions for architects, interior designers and stone buyers specifying dark natural marble. Both stones bring dramatic depth to luxury residences, boutique hotels and commercial interiors, yet they create noticeably different moods under daylight and architectural lighting. From our factory in Shuitou, Nan'an, Fujian, we supply both stones as slabs and cut-to-size stonework so project teams can evaluate them side by side before locking in a specification.",
+      },
+      { type: "h2", text: "Base color and veining character" },
+      {
+        type: "p",
+        html: 'The clearest distinction is visual temperature. <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> features a deep jet-black background crossed by crisp white calcite veins that create high-contrast, graphic definition. It anchors monochrome and contemporary spaces where clean black-and-white contrast is the focal point. For a closer look at its mineral makeup and grading, see our guide on <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/st-laurent-marble/">St. Laurent marble</a> carries a darker black-brown base laced with warm golden-amber and white veining. That warmer movement softens the overall palette and gives lounges, boutique bathrooms and reception areas a richer, more intimate tone than stark black-and-white stone.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-vs-st-laurent-marble-detail.webp"),
+        alt: "Close-up comparison of polished Nero Marquina black marble with crisp white veins beside dark St. Laurent marble with warm gold and white veins paired with brushed brass and walnut wood samples",
+      },
+      { type: "h2", text: "Material pairings: metals, wood and architectural palettes" },
+      {
+        type: "p",
+        html: 'Because Nero Marquina reads as a pure cool-to-neutral black with bright white veins, it pairs effortlessly with brushed stainless steel, polished chrome, matte black hardware, white plaster and pale oak. When designers want crisp architectural lines across <a href="/products/category/black-marble/">black marble</a> floors, feature walls or monolithic kitchen islands, Nero Marquina keeps the palette sharp and unmistakable.',
+      },
+      {
+        type: "p",
+        html: 'St. Laurent belongs to our <a href="/products/category/exotic-stone/">exotic stone</a> range and excels alongside warm metals and natural timber. Its golden and warm-toned veins naturally echo brushed brass, bronze fixtures, walnut millwork and warm ambient lighting—making it a frequent choice for hospitality bars, boutique hotel vanities and luxury lounge cladding.',
+      },
+      { type: "h2", text: "Available finishes and bookmatching options" },
+      {
+        type: "p",
+        html: 'Both marbles respond well to architectural surface finishing, though Nero Marquina offers a broader standard finish menu for varied project conditions. Nero Marquina is supplied in polished, honed, leathered and brushed finishes, with bookmatched layouts available on request—explore how each surface performs in our <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes guide</a>.',
+      },
+      {
+        type: "p",
+        html: 'St. Laurent is commonly specified in polished or honed finishes, with bookmatching available on request for statement elevations. A polished surface amplifies the contrast between dark backgrounds and mineral veins in both stones, while a honed finish reduces glare and softens reflection in brightly lit rooms. For mirrored feature walls, review our <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a> layout guidelines.',
+      },
+      { type: "h2", text: "Thickness, supply formats and project scope" },
+      {
+        type: "p",
+        html: 'Project format often guides the choice between these two stones. <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> are supplied in 16mm, 18mm, 20mm, 30mm or custom thicknesses, alongside tiles, blocks and fabricated pieces—making it straightforward to coordinate large multi-room packages across floors, walls, vanities, stairs and furniture with flexible MOQ for both project and distributor orders.',
+      },
+      {
+        type: "p",
+        html: 'St. Laurent marble is supplied in 18mm, 20mm and 30mm thicknesses as slabs and cut-to-size components, with project selection available for consistent veining across bathrooms, wall panels, counters and hospitality interiors. Many projects even combine both stones: Nero Marquina for primary architectural flooring and corridors, and St. Laurent as a warm accent for feature vanity tops or lounge wall panels.',
+      },
+      { type: "h2", text: "How to specify and compare factory samples" },
+      {
+        type: "p",
+        html: 'Because natural marble varies from block to block, reviewing live slab photos and physical samples under your project lighting is essential before fabrication. Follow our checklist on <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a> to evaluate vein density, background tone and dry-lay continuity. When you are ready to compare Nero Marquina and St. Laurent for an upcoming residential or commercial build, <a href="/contact/">contact our Shuitou factory</a> with your drawings, preferred finish and thickness requirements for current slab selection photos and sample dispatch.',
+      },
+    ],
+    seoTitle: "Nero Marquina vs. St. Laurent Marble | Black Marble Comparison",
+    seoDescription:
+      "Compare Nero Marquina vs. St. Laurent marble for slabs, vanities, wall panels and hospitality interiors: base color, white vs. gold veining, finishes and supply.",
+  },
+  {
     slug: "nero-marquina-marble-care",
     title: "Nero Marquina Marble Care and Maintenance: Sealing, Cleaning and Long-Term Protection",
     excerpt:
