@@ -35,6 +35,71 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-vs-grand-antique-marble",
+    title: "Nero Marquina vs. Grand Antique Marble: Veining, Contrast, Finishes and Project Selection",
+    excerpt:
+      "Compare Nero Marquina and Grand Antique marble for slabs, feature walls, luxury floors and hospitality interiors: veining contrast, finishes, thickness options and factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-26",
+    image: img("blog/nero-marquina-vs-grand-antique-marble-hero.webp"),
+    imageAlt:
+      "Side-by-side full-height polished slabs of deep jet-black Nero Marquina marble with crisp white veining and dramatic black-and-white brecciated Grand Antique marble in a sunlit stone gallery",
+    ogImage: img("blog/nero-marquina-vs-grand-antique-marble-og.jpg"),
+    paragraphs: [
+      "Choosing between Nero Marquina and Grand Antique marble comes down to visual rhythm and scale: Nero Marquina delivers a uniform jet-black background with crisp white calcite veins, while Grand Antique makes a bold architectural centerpiece with dramatic, high-contrast black and white graphic patterns.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina vs. Grand Antique marble is a classic specification comparison for architects, interior designers and stone buyers working with black-and-white natural stone. Both marbles bring unmistakable monochrome drama to luxury residences, flagship retail stores and hospitality interiors, yet they behave very differently across large surfaces. From our factory in Shuitou, Nan'an, Fujian, we supply both stones as slabs and cut-to-size stonework so project teams can evaluate veining scale and layout before fabrication.",
+      },
+      { type: "h2", text: "Veining structure and black-and-white balance" },
+      {
+        type: "p",
+        html: 'The primary difference is how black and white are distributed across the slab. <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> is anchored by a deep jet-black field crossed by fine to medium crisp white calcite veins. It reads primarily as a dark architectural stone with controlled linear movement, making it versatile for both expansive surfaces and refined details. For a deeper look at its stone characteristics, see our guide on <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/grand-antique-marble/">Grand Antique marble</a> delivers far bolder, more graphic black-and-white contrast. Instead of thin veins across a dark base, its surface is defined by dramatic, interlocking black and stark white areas that immediately command visual attention. In minimal interiors, Grand Antique is typically chosen when the stone itself is meant to be the focal point of the room.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-vs-grand-antique-marble-detail.webp"),
+        alt: "Close-up comparison of polished Nero Marquina black marble with crisp white veins beside graphic black-and-white Grand Antique marble paired with brushed steel and frosted glass samples",
+      },
+      { type: "h2", text: "Interior pairings and spatial scale" },
+      {
+        type: "p",
+        html: 'Because Nero Marquina maintains a consistent dark background, it works seamlessly across large architectural runs—from <a href="/products/category/black-marble/">black marble</a> floors and bathroom walls to fireplaces, countertops and custom furniture—without visually overwhelming adjacent materials. It pairs effortlessly with brushed stainless steel, matte black fixtures, warm timber and white plaster.',
+      },
+      {
+        type: "p",
+        html: 'Grand Antique belongs to our <a href="/products/category/exotic-stone/">exotic stone</a> collection and shines in statement zones where bold rhythm elevates the architecture: hotel lobby panels, retail interiors, dramatic feature walls and inlaid floor medallions. It pairs especially well with architectural metal, glass and clean minimalist backdrops that let its graphic black-and-white movement stand out.',
+      },
+      { type: "h2", text: "Finishes and bookmatched feature walls" },
+      {
+        type: "p",
+        html: 'Surface finish shapes how strongly each marble reflects light. Nero Marquina is available in polished, honed, leathered and brushed finishes, with bookmatching available on request. A polished finish sharpens its black depth and white veining, while honed or leathered surfaces soften glare in bright interiors—see our <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes guide</a> for details.',
+      },
+      {
+        type: "p",
+        html: 'Grand Antique marble is commonly supplied in polished or honed finishes, with bookmatched selection available for high-impact elevations. Because Grand Antique carries such strong graphic contrast, dry-lay planning and bookmatch discussion are especially valuable on multi-panel walls; for mirrored layout principles, review our <a href="/blog/nero-marquina-bookmatched-marble/">Nero Marquina bookmatched marble</a> guide.',
+      },
+      { type: "h2", text: "Supply formats, thickness and factory selection" },
+      {
+        type: "p",
+        html: 'Project scope often determines whether one stone or a pairing of both is best. <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> are supplied in 16mm, 18mm, 20mm, 30mm or custom thicknesses, alongside tiles, blocks and fabricated pieces with flexible MOQ for project and distributor orders. Grand Antique is supplied as slabs and cut-to-size stonework with project matching so statement elevations stay cohesive.',
+      },
+      {
+        type: "p",
+        html: 'Many hospitality and residential projects combine both stones in the same design—using Nero Marquina for primary floors, vanities and architectural trim while reserving Grand Antique for a focal lobby wall or floor medallion. Before confirming fabrication, review our checklist on <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a>, and <a href="/contact/">contact our Shuitou factory</a> with your drawings, target dimensions and finish preferences to inspect current slab photos and arrange samples.',
+      },
+    ],
+    seoTitle: "Nero Marquina vs. Grand Antique Marble | Black Marble Guide",
+    seoDescription:
+      "Compare Nero Marquina and Grand Antique marble for slabs, feature walls, floors and luxury projects: black-and-white contrast, veining, finishes and supply.",
+  },
+  {
     slug: "nero-marquina-vs-st-laurent-marble",
     title: "Nero Marquina vs. St. Laurent Marble: Color, Veining, Finishes and Project Selection",
     excerpt:
