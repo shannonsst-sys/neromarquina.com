@@ -35,6 +35,76 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-vs-copacabana-granite",
+    title: "Nero Marquina vs. Copacabana Granite: Veining, Durability, Finishes and Project Selection",
+    excerpt:
+      "Compare Nero Marquina marble and Copacabana granite for countertops, kitchen islands, bar tops and feature walls: veining, durability, finishes, thickness and factory supply.",
+    category: "Buying Guide",
+    date: "2026-12-27",
+    image: img("blog/nero-marquina-vs-copacabana-granite-hero.webp"),
+    imageAlt:
+      "Side-by-side full-height polished slabs of deep jet-black Nero Marquina marble with crisp white veining and dramatic black-and-white undulating Copacabana granite in an architectural showroom",
+    ogImage: img("blog/nero-marquina-vs-copacabana-granite-og.jpg"),
+    paragraphs: [
+      "Choosing between Nero Marquina marble and Copacabana granite comes down to surface character and daily wear: Nero Marquina offers a deep jet-black marble field with crisp white linear veins, while Copacabana granite pairs sweeping black-and-white movement with the everyday resilience of natural granite.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina vs. Copacabana granite is a practical comparison for architects, interior designers, fabricators and B2B stone buyers specifying black-and-white natural stone. Both materials bring dramatic monochrome contrast to residential kitchens, hospitality bars, feature walls and commercial interiors, yet they differ fundamentally in geology, veining rhythm and surface performance. From our factory in Shuitou, Nan'an, Fujian, we supply both stones as export slabs and fabricated stonework so project teams can evaluate full-slab photos before cutting.",
+      },
+      { type: "h2", text: "Geology and everyday surface performance" },
+      {
+        type: "p",
+        html: 'The first distinction is stone type. <a href="/products/nero-marquina-marble/">Nero Marquina marble</a> is a fine-grained natural marble prized for its rich black depth and tailored architectural look. Like all calcite-based marbles, it requires sensible sealing and neutral cleaning on active surfaces to guard against etching from acidic food or drink—see our <a href="/blog/nero-marquina-marble-care/">Nero Marquina marble care guide</a> for maintenance practices.',
+      },
+      {
+        type: "p",
+        html: '<a href="/products/copacabana-granite/">Copacabana granite</a> is a natural exotic granite engineered by geology for higher everyday resilience. In busy work zones such as <a href="/blog/nero-marquina-kitchen-island/">kitchen islands</a>, <a href="/blog/nero-marquina-bar-top/">hospitality bar tops</a> and commercial counters, granite offers stronger resistance to scratching, heat and daily kitchen traffic. For a broader look at stone behavior on worktops, see our comparison of <a href="/blog/marble-vs-granite-for-black-stone-countertops/">marble vs. granite for black stone countertops</a>.',
+      },
+      { type: "h2", text: "Veining rhythm and black-and-white movement" },
+      {
+        type: "p",
+        html: 'Visually, the two stones create very different moods. Nero Marquina is anchored by a calm, uniform jet-black background crossed by sharp, fine-to-medium white calcite veins. It reads primarily as a black architectural surface, which makes it easy to repeat across large floors, wall panels, fireplace surrounds and bathroom vanities without visual clutter. Learn more about its stone character in our guide on <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a>.',
+      },
+      {
+        type: "p",
+        html: 'Copacabana granite belongs to our <a href="/products/category/exotic-stone/">exotic stone</a> collection and brings bold, sweeping waves of black and bright white mineral bands across the slab. Instead of a quiet dark field, every slab delivers fluid, high-contrast movement that naturally becomes the visual centerpiece of an island, bar front or statement wall.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-vs-copacabana-granite-detail.webp"),
+        alt: "Close-up comparison of deep jet-black Nero Marquina marble with crisp white veins beside textured black-and-white Copacabana granite paired with brushed stainless steel and matte black hardware samples",
+      },
+      { type: "h2", text: "Finishes, textures and lighting" },
+      {
+        type: "p",
+        html: 'Finish selection shapes both color depth and tactile feel. Nero Marquina is supplied in polished, honed, leathered and brushed finishes, with bookmatching available on request. A polished surface maximizes black depth and white contrast, while honed or leathered finishes soften reflections in sunlit rooms—explored in detail in our <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes guide</a>.',
+      },
+      {
+        type: "p",
+        html: "Copacabana granite is commonly finished in polished, leathered or honed surfaces. A polished finish sharpens its crystalline sheen and white-on-black contrast for bars and feature walls, while a leathered finish highlights the stone's natural mineral texture and helps disguise fingerprints on active kitchen islands and commercial counters.",
+      },
+      { type: "h2", text: "Thickness, fabrication and project applications" },
+      {
+        type: "p",
+        html: 'Our factory supplies <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> in 16mm, 18mm, 20mm, 30mm or custom thickness, along with cut-to-size tiles, blocks and <a href="/products/category/finished-stonework/">finished stonework</a>. That broad thickness range makes Nero Marquina adaptable for wall cladding, flooring, basins, stairs, fireplaces and <a href="/products/nero-marquina-countertops/">custom countertops</a>.',
+      },
+      {
+        type: "p",
+        html: "Copacabana granite is supplied in 20mm, 30mm or custom thickness as slabs and fabricated pieces for interior and selected covered applications. In mixed-stone projects, designers often pair both stones in the same property: Copacabana granite on high-traffic kitchen islands, bar tops and commercial counters, and Nero Marquina across <a href=\"/products/category/black-marble/\">black marble</a> bathroom vanities, fireplaces, flooring and architectural wall cladding.",
+      },
+      { type: "h2", text: "Selecting slabs and ordering from our Shuitou factory" },
+      {
+        type: "p",
+        html: 'Because both stones are natural materials with slab-to-slab variation, reviewing live bundle photos is essential before cutting. Our team in Shuitou provides full-slab photographs, vein-direction advice and custom edge or miter fabrication for both B2B stock orders and project packages. To compare current Nero Marquina and Copacabana granite inventory or request slab photos for your drawings, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina vs. Copacabana Granite | Comparison Guide",
+    seoDescription:
+      "Compare Nero Marquina marble and Copacabana granite for countertops, kitchen islands, bars and feature walls: veining, durability, finishes and supply.",
+  },
+  {
     slug: "nero-marquina-vs-grand-antique-marble",
     title: "Nero Marquina vs. Grand Antique Marble: Veining, Contrast, Finishes and Project Selection",
     excerpt:
