@@ -35,6 +35,77 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-marble-supplier",
+    title: "Nero Marquina Marble Supplier: How to Source Slabs, Tiles, Blocks and Finished Stonework from a Factory",
+    excerpt:
+      "A B2B sourcing guide for buyers choosing a Nero Marquina marble supplier: supply formats, slab selection, finishes, inspection photos, export packing and fabrication from drawings.",
+    category: "Buying Guide",
+    date: "2026-12-28",
+    image: img("blog/nero-marquina-marble-supplier-hero.webp"),
+    imageAlt:
+      "Polished deep black Nero Marquina marble slabs with crisp white calcite veining standing on steel A-frame racks inside a stone factory showroom, supplied by a Nero Marquina marble supplier",
+    ogImage: img("blog/nero-marquina-marble-supplier-og.jpg"),
+    paragraphs: [
+      "Choosing a Nero Marquina marble supplier starts with matching the supply format to the project, then confirming slab selection, finish, inspection records and export packing before the order ships.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "For importers, wholesalers, fabricators, designers and project contractors, choosing a Nero Marquina marble supplier is less about a single price and more about consistency: the right supply format, a clear visual target for the black background and white veining, and reliable communication before loading. Nero Marquina Stone Factory in Shuitou, Nan'an, Fujian supplies <a href=\"/products/nero-marquina-marble/\">Nero Marquina marble</a> as slabs, tiles, blocks and fabricated pieces for B2B stock orders and custom projects. This guide explains what B2B buyers usually confirm with a supplier before placing an order.",
+      },
+      { type: "h2", text: "Match the supply format to the buyer and the project" },
+      {
+        type: "p",
+        html: 'A capable supplier should be able to discuss the format that fits your stage of work. <a href="/products/nero-marquina-slabs/">Nero Marquina slabs</a> are the usual choice for distributors, fabricators and project contractors who will cut the stone themselves or reserve bundles for a project. <a href="/products/nero-marquina-blocks/">Nero Marquina blocks</a> suit slab processors and large-volume buyers who want upstream control of the material and its cutting plan.',
+      },
+      {
+        type: "p",
+        html: 'When the project needs finished sizes, <a href="/products/nero-marquina-tiles/">cut-to-size Nero Marquina tiles</a> are fabricated in 300x300, 600x600, 600x1200mm or custom formats, and <a href="/products/category/finished-stonework/">finished stonework</a> such as <a href="/products/nero-marquina-countertops/">countertops and islands</a> and <a href="/products/nero-marquina-basin/">basins</a> can be produced from drawings. The overview of <a href="/products/category/slabs-and-blocks/">slabs and blocks</a> and the <a href="/products/category/black-marble/">black marble</a> category show how these formats sit together.',
+      },
+      { type: "h2", text: "Define the visual target for Nero Marquina marble" },
+      {
+        type: "p",
+        html: 'Nero Marquina is a natural marble, so the black field and white veining vary from slab to slab. Some buyers want a calm, even black background with fine white lines for large floors or wall planes, while a feature wall, fireplace or island may call for bolder movement. Describe that target early, and ask for full-slab photos rather than relying on a small sample. Our guides on <a href="/blog/what-is-nero-marquina-marble/">what Nero Marquina marble is</a> and <a href="/blog/how-to-select-nero-marquina-slabs/">how to select Nero Marquina slabs</a> explain how to read vein movement before reserving material.',
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-marble-supplier-detail.webp"),
+        alt: "Close-up of polished and honed Nero Marquina marble tiles and thick slab samples with crisp white veining arranged on a factory inspection table for a Nero Marquina marble supplier",
+      },
+      { type: "h2", text: "Confirm thickness, finish and fabrication details" },
+      {
+        type: "p",
+        html: 'Specifications should be written down before production. For slab supply, the usual thicknesses are 18mm, 20mm and 30mm, while the Nero Marquina marble range also lists 16mm or custom thickness. Cut-to-size tiles are listed in 10mm, 12mm, 15mm and 18mm. See our <a href="/blog/nero-marquina-marble-slab/">Nero Marquina marble slab guide</a> for how thickness and finish are usually specified for export.',
+      },
+      {
+        type: "p",
+        html: 'Finish changes how the stone reads. Polished Nero Marquina deepens the black and sharpens the white veins, while honed, leathered or brushed surfaces soften reflections. Bookmatched layouts can be prepared on request for mirrored feature walls. Compare options in our <a href="/blog/nero-marquina-marble-finishes/">Nero Marquina marble finishes guide</a>. For fabricated pieces, the factory works from CAD, PDF or clear dimensions and aligns edge profiles, sink openings and dry layout before cutting, as described in our note on <a href="/blog/factory-fabrication-for-custom-stone-projects/">factory fabrication for custom stone projects</a>.',
+      },
+      { type: "h2", text: "Inspection, packing and export communication" },
+      {
+        type: "p",
+        html: "Before loading, buyers should be able to review what will ship. Our slab program includes photos and video before loading, and export orders are packed in strong seaworthy wooden bundles ready for container loading. Tiles are packed in crates with protective separation. A pre-shipment record helps the buyer and the factory agree on the visual target, the finish and the pieces in the order.",
+      },
+      {
+        type: "p",
+        html: "Minimum order quantity is flexible for project and distributor orders, so it is worth stating the quantity, destination and required delivery window in the first inquiry. Clear communication at this stage keeps later decisions about selection, packing and loading straightforward for international stone buyers.",
+      },
+      { type: "h2", text: "Questions to ask a Nero Marquina marble supplier" },
+      {
+        type: "p",
+        html: "Before confirming an order, B2B buyers usually ask: Which supply format fits this project? Can I review current bundle or block photos? Which thickness and finish are available for the specified format? How will the material be packed? Will photos or video be shared before loading? For fabricated pieces, which drawings or dimensions are needed to quote, and how will edges, cutouts and vein layout be confirmed?",
+      },
+      { type: "h2", text: "Request slab photos or a fabrication quote" },
+      {
+        type: "p",
+        html: 'If you are sourcing Nero Marquina marble for distribution, fabrication or a luxury project, send the visual target, format, thickness, finish and quantity so the factory can respond with relevant material photos or a fabrication review. To review current material or start a project brief, <a href="/contact/">contact the factory</a>.',
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Supplier | Factory Slabs, Tiles & Blocks",
+    seoDescription:
+      "How to choose a Nero Marquina marble supplier: slabs, tiles, blocks and finished stonework, slab selection, finishes, inspection photos and export packing.",
+  },
+  {
     slug: "nero-marquina-vs-copacabana-granite",
     title: "Nero Marquina vs. Copacabana Granite: Veining, Durability, Finishes and Project Selection",
     excerpt:
