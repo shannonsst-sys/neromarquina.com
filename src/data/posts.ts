@@ -35,6 +35,102 @@ const img = (path: string) => `/assets/images/optimized/${path}`;
 
 export const posts: Post[] = [
   {
+    slug: "nero-marquina-elevator-surrounds",
+    title: "Nero Marquina Marble Elevator Surrounds: Panels, Veining and Factory Fabrication",
+    excerpt:
+      "How architects and contractors specify Nero Marquina marble elevator surrounds: jamb and header panels, door returns, button cutouts, finishes and vein layout.",
+    category: "Buying Guide",
+    date: "2026-12-29",
+    image: img("blog/nero-marquina-elevator-surrounds-hero.webp"),
+    imageAlt:
+      "Luxury hotel lobby with two Nero Marquina marble elevator surrounds, featuring polished deep black marble panels and white veining around closed brushed brass elevator doors",
+    ogImage: img("blog/nero-marquina-elevator-surrounds-og.jpg"),
+    paragraphs: [
+      "Nero Marquina marble elevator surrounds frame elevator doors and adjacent lobby walls with deep black marble and white veining, fabricated as cut-to-size panels from project drawings.",
+    ],
+    body: [
+      {
+        type: "p",
+        html: "Nero Marquina marble elevator surrounds frame elevator doors, and often the adjacent lobby wall, with deep black marble and white veining. In hotels, offices and luxury residences, this framed entrance repeats on several floors, so the stone package needs a consistent design as well as accurate dimensions. Nero Marquina Stone Factory in Shuitou, Nan'an, Fujian supplies <a href=\"/products/nero-marquina-marble/\">Nero Marquina marble</a> and fabricates cut-to-size panels from drawings. This guide covers what architects, designers and contractors should define before ordering elevator surround panels.",
+      },
+      { type: "h2", text: "Where Nero Marquina marble elevator surrounds work best" },
+      {
+        type: "p",
+        html: "An elevator lobby is usually viewed from a short distance, and visitors stand directly in front of the doors while waiting. The strong contrast of Nero Marquina makes each opening read clearly against lighter plaster, warm wood or brushed bronze and stainless steel doors. Designers can use the stone as a narrow portal around each elevator, or extend it across the full elevator bank to create one continuous black wall.",
+      },
+      {
+        type: "p",
+        html: "A narrow portal suits projects where each opening should be emphasized, such as a boutique hotel or a private residence. Full-wall cladding gives a larger commercial or hospitality lobby a more unified appearance and can connect visually with a nearby <a href=\"/blog/nero-marquina-reception-desks/\">Nero Marquina reception desk</a>. If the same black marble should appear throughout the lobby, plan the surrounds together with the other <a href=\"/blog/nero-marquina-wall-cladding/\">Nero Marquina wall cladding</a> so that material selection and finish stay aligned.",
+      },
+      { type: "h2", text: "Break the surround into jambs, headers and returns" },
+      {
+        type: "p",
+        html: "A typical surround consists of two vertical jamb panels, one or more header panels above the opening, and return pieces that line the depth of the reveal. Each of these should appear on the elevation and on a section drawing. Show the clear elevator opening, the finished floor level, the ceiling or top line of the stone, and every joint between panels.",
+      },
+      {
+        type: "p",
+        html: "Decide whether the side jambs run the full height with the header fitted between them, or whether the header spans across the top of both jambs. A third option is a 45-degree mitered joint at the upper corners, which gives the surround the look of a picture frame. At the inside of the opening, the return to the elevator door frame can also be mitered or made with a butt joint. Whichever detail is chosen, apply it consistently and note which edges remain exposed and need to be finished.",
+      },
+      {
+        type: "p",
+        html: "Confirm the field dimensions with the elevator contractor before releasing panels for cutting. Elevator frames, thresholds and access requirements determine the clearances around the door, and the installer is responsible for the fixing method and substrate. For projects with many similar floors, indicate on the schedule which floors use identical panels and which differ, such as a taller lobby level or a floor with a separate entrance.",
+      },
+      { type: "h2", text: "Thickness and finish for elevator lobby panels" },
+      {
+        type: "p",
+        html: "<a href=\"/products/nero-marquina-slabs/\">Nero Marquina slabs</a> are supplied in 18mm, 20mm and 30mm, while <a href=\"/products/nero-marquina-tiles/\">Nero Marquina tiles</a> are available as 300x300, 600x600 and 600x1200mm or custom formats in 10mm, 12mm, 15mm and 18mm. Large slab panels reduce the number of joints around a wide opening. Smaller cut-to-size or standard tiles can work for a simpler framed detail or for repeated upper floors. The project team should confirm panel size and thickness against the chosen fixing system and the weight the wall can support.",
+      },
+      {
+        type: "image",
+        src: img("blog/nero-marquina-elevator-surrounds-detail.webp"),
+        alt: "Close-up of a honed Nero Marquina marble elevator surround with a mitered corner, white veining and a brushed brass elevator door frame",
+      },
+      {
+        type: "p",
+        html: "A polished finish deepens the black background and makes the white veins more vivid, especially under downlights in a formal lobby. A honed finish reduces reflections and gives a quieter surface, which can be useful where elevator doors are already reflective. Leathered and brushed finishes are also options for the broader Nero Marquina range. If the front panels and the returns use different treatments, state that clearly; otherwise, specifying one finish for the whole surround keeps the portal visually consistent. Compare the options in our guide to <a href=\"/blog/nero-marquina-marble-finishes/\">Nero Marquina marble finishes</a>.",
+      },
+      { type: "h2", text: "Plan vein direction across repeated openings" },
+      {
+        type: "p",
+        html: "Natural Nero Marquina varies from a mostly quiet black field with fine white lines to slabs with bold white movement. For an elevator bank, mark the preferred vein direction on each panel of the shop drawing. Running veins upward can emphasize the height of the opening, while carrying a continuous horizontal movement across several doors makes a full elevator wall read as a single composition. The possible result depends on the pattern of the selected slabs.",
+      },
+      {
+        type: "p",
+        html: "Symmetric entrances can use <a href=\"/blog/nero-marquina-bookmatched-marble/\">Nero Marquina bookmatched marble</a>, which is available on request, on the panels flanking or above the doors. Another approach is to reserve the most expressive material for the main lobby and use quieter slabs for the upper floors. Where consistency between pieces matters, discuss selecting sequential <a href=\"/products/category/slabs-and-blocks/\">slabs and blocks</a> and review full-slab photos before cutting. Our guide on <a href=\"/blog/how-to-select-nero-marquina-slabs/\">how to select Nero Marquina slabs</a> explains this review in more detail.",
+      },
+      { type: "h2", text: "Coordinate cutouts for call buttons and indicators" },
+      {
+        type: "p",
+        html: "Elevator surrounds often include openings for call buttons, floor indicators, key switches or access readers. Provide the exact position, size and shape of each opening, preferably from the elevator manufacturer's template, and show whether the fixture plate will cover the cut edge. Keep cutouts and panel joints coordinated on the same drawing so that an opening does not unintentionally fall across a joint or too close to the edge of a narrow jamb.",
+      },
+      {
+        type: "p",
+        html: "Also check the meeting points with adjacent materials. The bottom of the jambs meets the finished floor and the elevator threshold, the inner return meets the metal door frame, and the outer edge may meet plaster, timber or another stone. Show access panels and any removable sections required for maintenance. A matching threshold or floor border can be included in the cutting schedule if the designer wants the black marble to continue at floor level; see <a href=\"/blog/nero-marquina-flooring/\">Nero Marquina flooring</a> for related floor options.",
+      },
+      { type: "h2", text: "Prepare the drawing package for the factory" },
+      {
+        type: "p",
+        html: "Send CAD, PDF or clear shop drawings together with a panel schedule. For each piece, list the panel reference, floor or elevation, width, height, thickness, finish, edge profile and cutouts. Add reference photos or a visual description of the desired veining, plus any spare pieces the contractor wants to keep for future repairs. Minimum order quantity is flexible for project and distributor orders.",
+      },
+      {
+        type: "p",
+        html: "Before production, the factory aligns with the buyer on material selection, finish, thickness, edge detail and packing method. Processing includes cutting, polishing, drilling and dry layout, and a dry layout lets the buyer review how adjacent panels and their veins relate before shipment. Photos and video can be reviewed before loading. If the elevator package is part of a larger interior, related <a href=\"/products/category/finished-stonework/\">finished stonework</a> can be discussed in the same inquiry; see <a href=\"/blog/factory-fabrication-for-custom-stone-projects/\">what our factory can fabricate for custom stone projects</a>.",
+      },
+      { type: "h2", text: "Request a quote for elevator surround panels" },
+      {
+        type: "p",
+        html: "After installation, elevator lobbies still need normal marble care, particularly where luggage and cleaning equipment touch the lower panels. Our <a href=\"/blog/nero-marquina-marble-care/\">Nero Marquina marble care and maintenance</a> guide explains cleaning and protection.",
+      },
+      {
+        type: "p",
+        html: "To quote Nero Marquina marble elevator surrounds, send the elevations, panel schedule, preferred finish, quantity and destination country to our Shuitou factory. <a href=\"/contact/\">Contact the factory</a> to review material photos and fabrication details.",
+      },
+    ],
+    seoTitle: "Nero Marquina Marble Elevator Surrounds | Custom Panels",
+    seoDescription:
+      "Specify Nero Marquina marble elevator surrounds for hotels and offices: panel layouts, thicknesses, finishes, button cutouts and factory fabrication.",
+  },
+  {
     slug: "nero-marquina-marble-supplier",
     title: "Nero Marquina Marble Supplier: How to Source Slabs, Tiles, Blocks and Finished Stonework from a Factory",
     excerpt:
